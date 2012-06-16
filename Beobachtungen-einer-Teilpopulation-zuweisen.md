@@ -4,16 +4,13 @@
 3. Im Formular bei "Einer Teilpopulation zuweisen" die gewünschte wählen
 
 ### Verfügbare Beobachtungen
-**Beobachtungen der Info Flora**
-
+**Beobachtungen der Info Flora: **
 Im Juni 2012 wurden für die zu diesem Zeitpunkt erfassten Artförderprogramme alle Beobachtungen der Info Flora für den Kanton Zürich integriert (Stand Februar 2012). Weil dieses mal die Arten im grenznahen Umfeld leider nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. 
 
 Wenn ihr eine neue Art bzw. ein neues Artförderungsprogramm eröffnet und Beobachtungen der Info Flora zuordnen wollt, könnt ihr [mir](mailto: alex@barbalex.ch) das mitteilen, dann ergänze ich die Beobachtungen dieser Art.
 
-**Beobachtungen der Fachstelle Naturschutz**
-
+**Beobachtungen der Fachstelle Naturschutz: **
 Im Juni 2012 wurden alle Beobachtungen aus dem EvAB-Master der FNS importiert.
 
-**Eigene**
-
+**Eigene: **
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von Access aus in die AP Flora Datenbank importiert und anschliessend in [AP Flora Web](http://www.apflora.barbalex.ch) zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) eure EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
