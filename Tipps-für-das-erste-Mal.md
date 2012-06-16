@@ -5,6 +5,7 @@ Diese Anwendung ist nicht mobilfähig.
 
 ### Was müsst ihr wissen, um Arbeiten zu können?
 
+* Die Anwendung ist [hier](www.apflora.barbalex.ch)
 * Ihr braucht ein Login. Das wird von Topos vergeben
 * Nach erfolgreichem Login wählt ihr die Art bzw. das Artförderprogramm, mit dem ihr arbeiten wollt. 
 Ich habe den Begriff "Artförderprogramm" (in der Anwendung z.T. platzhalber abgekürzt "Programm") gewählt, weil es weder Arten sind (sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten) noch Aktionspläne im engen Sinn (da über 430 Arten involviert sind)
