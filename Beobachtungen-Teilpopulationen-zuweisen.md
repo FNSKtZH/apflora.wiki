@@ -1,13 +1,16 @@
 ### Verfügbare Beobachtungen
 **Beobachtungen der Info Flora**
+
 Im Juni 2012 wurden für die dannzumal erfassten Arten alle Beobachtungen aus dem nationalen Kreislauf integriert (Stand Februar 2012). Weil der FNS dieses mal die Arten im grenznahen Umfeld nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. 
 
 Wenn ihr eine neue Art bzw. ein neues Artförderungsprogramm eröffnet und Beobachtungen der Info Flora zuordnen wollt, könnt ihr [mir](mailto: alex@barbalex.ch) das mitteilen, dann ergänze ich die Beobachtungen dieser Art.
 
 **Beobachtungen der Fachstelle Naturschutz**
+
 Im Juni 2012 wurden alle Beobachtungen aus dem EvAB-Master der FNS importiert.
 
 **Eigene**
+
 Beobachtungen aus EvAB-GeoDB's können von Access aus in die Web-Datenbank importiert und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
 
 ### So wird's gemacht
