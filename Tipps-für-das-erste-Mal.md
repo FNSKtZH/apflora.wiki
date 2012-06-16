@@ -1,5 +1,5 @@
 ### Technische Voraussetzungen
-Ihr braucht einen modernen Browser. Überraschenderweise funktioniert die Anwendung auch auf dem Internet Explorer 9 nicht - Dateneingaben werden nicht gespeichert. Ich empfehle Google Chrome oder Firefox, mit denen habe ich entwickelt. Mit Safari auf Mac OsX hab ich's kurz probiert, scheint zu funktionieren.
+Ihr braucht einen modernen Browser. Ich empfehle Google Chrome oder Firefox, mit denen habe ich entwickelt. Mit Safari auf Mac OsX hab ich's kurz probiert, scheint zu funktionieren. Überraschenderweise funktioniert die Anwendung auch auf dem Internet Explorer 9 nicht - Dateneingaben werden nicht gespeichert.
 
 Diese Anwendung ist nicht mobilfähig.
 
