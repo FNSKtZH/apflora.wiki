@@ -1,9 +1,9 @@
-# Technische Voraussetzungen
+### Technische Voraussetzungen
 Ihr braucht einen modernen Browser. Überraschenderweise funktioniert die Anwendung auch auf dem Internet Explorer 9 nicht - Dateneingaben werden nicht gespeichert. Ich empfehle Google Chrome oder Firefox, mit denen habe ich entwickelt. Mit Safari auf Mac OsX hab ich's kurz probiert, scheint zu funktionieren.
 
 Diese Anwendung ist nicht mobilfähig.
 
-# Was müsst ihr wissen, um Arbeiten zu können?
+### Was müsst ihr wissen, um Arbeiten zu können?
 
 * Ihr braucht ein Login. Das wird von Topos vergeben
 * Nach erfolgreichem Login wählt ihr die Art bzw. das Artförderprogramm, mit dem ihr arbeiten wollt. 
@@ -18,7 +18,7 @@ Ausserdem habe ich die aktuellen Beobachtungen aus dem nationalen Kreislauf inte
 Zusätzlich importiert habe ich alle Beobachtungen aus dem EvAB-Master der FNS.
 Wenn ihr Arten aus EvAB-GeoDB's zuordnen wollt, so können diese von Access aus in die Web-Datenbank gebeamt und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr mir die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
 
-## Braucht es die Access-Version der Anwendung noch? 
+### Braucht es die Access-Version der Anwendung noch? 
 Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
 
 * Auswertungen, Abfragen, Exporte
