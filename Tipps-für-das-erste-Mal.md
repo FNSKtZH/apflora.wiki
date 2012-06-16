@@ -23,4 +23,4 @@ Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
 * Daten für das GIS bereitstellen
 * Logins kreieren
 
-In der Access-Anwendung kann man keine Beobachtungen mehr zuordnen. Alles Andere kann man (wenn man unbedingt will) vorläufig nach wie vor noch machen. Es ist aber meine Absicht, von jetzt an die Erfassung von Daten nur noch in der Web-Anwendung zu unterstützen. Der parallele Unterhalt zweier Anwendungen ist zu aufwändig. Wenn sich die Web-Anwendung bewährt, werde ich ihre Funktionen aus der Access-Anwendung entfernen.
+In der Access-Anwendung kann man keine Beobachtungen mehr zuordnen. Alles Andere kann man (wenn man unbedingt will) vorläufig nach wie vor noch machen. Es ist aber meine Absicht, von jetzt an die Erfassung von Daten nur noch in der Web-Anwendung zu unterstützen. Der parallele Unterhalt zweier Anwendungen ist zu aufwändig. Wenn sich AP Flora Web bewährt, werde ich ihre Funktionen aus der Access-Anwendung entfernen.
