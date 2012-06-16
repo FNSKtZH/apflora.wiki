@@ -11,7 +11,7 @@ Im Juni 2012 wurden alle Beobachtungen aus dem EvAB-Master der FNS importiert.
 
 **Eigene**
 
-Beobachtungen aus EvAB-GeoDB's können von Access aus in die Web-Datenbank importiert und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
+Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von Access aus in die Web-Datenbank importiert und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
 
 ### So wird's gemacht
 1. Artförderprogramm wählen
