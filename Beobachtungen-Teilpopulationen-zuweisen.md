@@ -1,7 +1,7 @@
 ### Verfügbare Beobachtungen
 **Beobachtungen der Info Flora**
 
-Im Juni 2012 wurden für die zu diesem Zeitpunkt erfassten Artförderprogramme alle Beobachtungen aus dem nationalen Kreislauf integriert (Stand Februar 2012). Weil der FNS dieses mal die Arten im grenznahen Umfeld nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. 
+Im Juni 2012 wurden für die zu diesem Zeitpunkt erfassten Artförderprogramme alle Beobachtungen der Info Flora für den Kanton Zürich integriert (Stand Februar 2012). Weil dieses mal die Arten im grenznahen Umfeld leider nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. 
 
 Wenn ihr eine neue Art bzw. ein neues Artförderungsprogramm eröffnet und Beobachtungen der Info Flora zuordnen wollt, könnt ihr [mir](mailto: alex@barbalex.ch) das mitteilen, dann ergänze ich die Beobachtungen dieser Art.
 
