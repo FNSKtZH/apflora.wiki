@@ -13,11 +13,6 @@ Ich habe den Begriff "Artförderprogramm" (in der Anwendung z.T. platzhalber abg
 
 Bitte meldet mir alle Fehler und Verbesserungsvorschläge per mail oder besser: [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
 
-Ausserdem habe ich die aktuellen Beobachtungen aus dem nationalen Kreislauf integriert (Stand Februar 2012). Weil uns dieses mal die Arten im grenznahen Umfeld nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. Ich habe nur Beobachtungen der rund 430 Arten importiert, die in der ApFloraDb bearbeitet werden - sonst gibt das Hunderte von Megabytes. Wenn ihr eine neue Art eröffnet (das funktioniert jetzt im Gegensatz zu früher gut) und Beobachtungen aus dem nationalen Kreislauf zuordnen wollt, könnt ihr mir das mitteilen, dann ergänze ich die Beobachtungen dieser Art.
-
-Zusätzlich importiert habe ich alle Beobachtungen aus dem EvAB-Master der FNS.
-Wenn ihr Arten aus EvAB-GeoDB's zuordnen wollt, so können diese von Access aus in die Web-Datenbank gebeamt und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr mir die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
-
 ### Braucht es die Access-Version der Anwendung noch? 
 Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
 
