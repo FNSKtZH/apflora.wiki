@@ -1,16 +1,9 @@
+
+
 # Technische Voraussetzungen
 Ihr braucht einen modernen Browser. Überraschenderweise funktioniert die Anwendung auch auf dem Internet Explorer 9 nicht - Dateneingaben werden nicht gespeichert. Ich empfehle Google Chrome (das ist der mit Abstand schnellste Browser) oder Firefox, mit denen habe ich entwickelt. Mit Safari auf Mac OsX hab ich's kurz probiert, scheint zu funktionieren.
 
 Diese Anwendung ist nicht mobilfähig.
-
-## Braucht es die Access-Version der Anwendung noch? 
-Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
-
-* Auswertungen, Abfragen, Exporte
-* Jahresberichte erstellen
-* Adressen verwalten
-* Daten für das GIS bereitstellen
-* Logins kreieren
 
 # Was müsst ihr wissen, um Arbeiten zu können?
 
@@ -25,5 +18,14 @@ Ausserdem habe ich die aktuellen Beobachtungen aus dem nationalen Kreislauf inte
 
 Zusätzlich importiert habe ich alle Beobachtungen aus dem EvAB-Master der FNS.
 Wenn ihr Arten aus EvAB-GeoDB's zuordnen wollt, so können diese von Access aus in die Web-Datenbank gebeamt und anschliessend in der Web-Anwendung zugeordnet werden. Vorübergehend könnt ihr mir die EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
+
+## Braucht es die Access-Version der Anwendung noch? 
+Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
+
+* Auswertungen, Abfragen, Exporte
+* Jahresberichte erstellen
+* Adressen verwalten
+* Daten für das GIS bereitstellen
+* Logins kreieren
 
 In der Access-Anwendung kann man keine Beobachtungen mehr zuordnen. Alles Andere kann man (wenn man unbedingt will) vorläufig nach wie vor noch machen. Es ist aber meine Absicht, von jetzt an die Erfassung von Daten nur noch in der Web-Anwendung zu unterstützen. Der parallele Unterhalt zweier Anwendungen ist zu aufwändig. Wenn sich die Web-Anwendung bewährt, werde ich ihre Funktionen aus der Access-Anwendung entfernen.
