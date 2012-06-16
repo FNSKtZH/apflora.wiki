@@ -1,3 +1,8 @@
+### So wird's gemacht
+1. Artförderprogramm wählen
+2. Im Strukturbaum eine nicht zugewiesene Beobachtung wählen
+3. Im Formular bei "Einer Teilpopulation zuweisen" die gewünschte wählen
+
 ### Verfügbare Beobachtungen
 **Beobachtungen der Info Flora**
 
@@ -12,8 +17,3 @@ Im Juni 2012 wurden alle Beobachtungen aus dem EvAB-Master der FNS importiert.
 **Eigene**
 
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von Access aus in die AP Flora Datenbank importiert und anschliessend in [AP Flora Web](http://www.apflora.barbalex.ch) zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) eure EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
-
-### So wird's gemacht
-1. Artförderprogramm wählen
-2. Im Strukturbaum eine nicht zugewiesene Beobachtung wählen
-3. Im Formular bei "Einer Teilpopulation zuweisen" die gewünschte wählen
