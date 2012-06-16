@@ -10,7 +10,7 @@ Diese Anwendung ist nicht mobilfähig.
 * Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt. 
 Ich habe den Begriff "Artförderprogramm" (in der Anwendung z.T. platzhalber abgekürzt "Programm") gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. Es sind auch keine Aktionspläne im engen Sinn, da über 430 Arten involviert sind
 * Die Menubefehle sind gut versteckt: Ihr findet sie, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt
-* Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, die Art scheint mir zum Testen geeignet, da sie offensichtlich keinem anderen Zweck dient (hoffentlich verletze ich hier nicht die Gefühle eines Forstingenieurs bzw. einer Forstingenieurin?). In diesem Artförderprogramm könnt ihr also alles ausprobieren, was euch nicht geheuer ist.
+* Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, die Art ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr also alles ausprobieren, was euch (noch) nicht geheuer ist.
 
 Bitte meldet mir alle Fehler und Verbesserungsvorschläge per mail oder besser: [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
 
