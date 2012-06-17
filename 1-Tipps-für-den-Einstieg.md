@@ -7,9 +7,7 @@ AP Flora Web ist _nicht_ mobilfähig.
 
 * Die Anwendung ist [hier](www.apflora.barbalex.ch)
 * Ihr braucht ein Login. Das wird von Topos vergeben, z.B. von [Charlotte](mailto: salzmann@toposmm.ch)
-* Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt. 
-
-Diesen Begriff (in der Anwendung z.T. als "Programm" abgekürzt) habe ich gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. Es sind auch keine Aktionspläne im engen Sinn, da über 430 Arten involviert sind
+* Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt. Diesen Begriff (in der Anwendung z.T. als "Programm" abgekürzt) habe ich gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. Es sind auch keine Aktionspläne im engen Sinn, da über 430 Arten involviert sind
 * Die Menubefehle sind gut versteckt: Ihr findet sie, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt
 * Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, die Art ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr also alles ausprobieren, was euch (noch) nicht geheuer ist.
 
