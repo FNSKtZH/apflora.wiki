@@ -1,7 +1,7 @@
 ### Technische Voraussetzungen
 Ihr braucht einen modernen Browser. Empfehlenswert sind Google Chrome oder Firefox, mit denen wurde AP Flora Web entwickelt. Mit Safari auf Mac OsX hab ich's kurz probiert, scheint zu funktionieren. Überraschenderweise funktioniert die AP Flora Webauf dem Internet Explorer 9 nicht - Dateneingaben werden nicht gespeichert.
 
-AP Flora Web ist _nicht _mobilfähig.
+AP Flora Web ist _nicht_ mobilfähig.
 
 ### Was müsst ihr wissen, um Arbeiten zu können?
 
