@@ -9,4 +9,4 @@ Und zwar vor allem aus drei Gründen:
 
 Mit anderen Worten: Wer Daten im Feld erfassen will, braucht wohl ein Windows 8 Tablett mit genügend grossem Bildschirm und kann nur arbeiten, wo Datenempfang besteht.
 
-Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist und ob jemand tatsächlich mit AP Flora Weg im Feld arbeitet.
+Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist und ob jemand tatsächlich mit AP Flora Web im Feld arbeitet.
