@@ -1,7 +1,7 @@
 Das ist die Wiki für AP Flora Web.
 
-Hier findet ihr Tipps von mir. 
+[Hier](https://github.com/barbalex/apflora/wiki/_pages) findet ihr Tipps von mir. 
 
-Ihr könnt aber gerne eigene Erfahrungen festhalten, um anderen die Arbeit zu erleichtern!
+Ihr könnt gerne eigene Erfahrungen ergänzen, um anderen die Arbeit zu erleichtern!
 
 Alex
