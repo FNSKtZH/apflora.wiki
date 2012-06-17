@@ -10,7 +10,7 @@ AP Flora Web ist _nicht_ mobilfähig.
 * Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt. Diesen Begriff (in der Anwendung z.T. als "Programm" abgekürzt) habe ich gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. Der an sich passende Begriff "Aktionsplan" wird für die paar Dutzend besonders geförderter Arten verwendet
 * Die Menubefehle sind gut versteckt: Ihr findet sie, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt
 * Ein Teil der Objekte können verschoben werden: Teilpopulationen, Massnahmen, Feldkontrollen, Freiwilligen-Kontrollen und Beobachtungen. Das geht auch mit drag and drop im Strukturbaum
-* Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, die Art ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr also alles ausprobieren, was euch (noch) nicht geheuer ist.
+* Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, Abies alba ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist.
 
 Bitte meldet mir alle Fehler und Verbesserungsvorschläge per mail oder besser: [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
 
