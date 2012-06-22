@@ -5,4 +5,4 @@ Und [hier](https://github.com/barbalex/apflora/wiki/_pages) findet ihr Tipps und
 
 Ihr könnt gerne eigene Erfahrungen ergänzen, um anderen die Arbeit zu erleichtern!
 
-Alex
+[Alex](mailto: alex@barbalex.ch)
