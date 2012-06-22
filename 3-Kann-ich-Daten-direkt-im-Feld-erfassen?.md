@@ -1,6 +1,6 @@
 AP Flora Web ist grundsätzlich _nicht_ mobilfähig.
 
-Und zwar vor allem aus drei Gründen:
+Und zwar vor allem aus diesen Gründen:
 
 1. Die Befehle werden nur über die rechte Maustaste erreicht. Diese Einschränkung liesse sich ev. mit einem Windows 8 Tablett mit einem Stift umgehen
 2. Die Datenbank wird nicht lokal repliziert. Das heisst, Arbeiten ist nur mit Netzwerkverbindung möglich
