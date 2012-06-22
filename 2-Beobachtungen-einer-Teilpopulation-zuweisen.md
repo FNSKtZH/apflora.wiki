@@ -8,6 +8,11 @@ oder:
 1. Artförderprogramm wählen
 2. Im Strukturbaum die gewünschte Beobachtung zu den Beobachtungen der gewünschten Teilpopulation ziehen (drag and drop)
 
+oder:
+
+1. Luftbild mit Teilpopulationen und nicht zugeordneten Beobachtungen öffnen (dazu im Strukturbaum mit der rechten Maustaste auf "nicht zugeordnete Beobachtungen" klicken)
+2. Beobachtungen auf Teilpopulationen ziehen (drag and drop)
+
 ### Verfügbare Beobachtungen
 **Beobachtungen der Info Flora:** Im Juni 2012 wurden für die zu diesem Zeitpunkt erfassten Artförderprogramme alle Beobachtungen der Info Flora für den Kanton Zürich integriert (Stand Februar 2012). Weil dieses mal die Arten im grenznahen Umfeld leider nicht geliefert wurden, habe ich diejenigen aus den alten Daten ergänzt - rund 600 davon wurden schon Teilpopulationen zugeordnet. 
 
