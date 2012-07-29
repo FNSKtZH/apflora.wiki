@@ -1,4 +1,4 @@
-### So wird's gemacht
+### So wird's gemacht:
 1. Artförderprogramm wählen
 2. Im Strukturbaum eine nicht zugewiesene Beobachtung wählen
 3. Im Formular bei "Einer Teilpopulation zuweisen" die gewünschte wählen
