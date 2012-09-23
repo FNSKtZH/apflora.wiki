@@ -1,8 +1,8 @@
-AP Flora Web ist (nur) eingeschränkt mobilfähig.
+AP Flora Web ist (nur) eingeschränkt mobilfähig, da primär für den Desktop-Einsatz entwickelt.
 
 **Kleine Bedienungs-Elemente**
 
-Im Baum die gewünschte Zeile zu treffen klappt auf meinem iPad meistens. Manchmal trifft man aber die falsche, da die Grössen und Abstände nicht für den kleinen, hochaufgelösten Bildschirm und die Fingerbedienung optimiert sind.
+Im Baum die gewünschte Zeile zu treffen klappt auf meinem iPad meistens. Manchmal trifft man aber die falsche, da die Grössen und Abstände nicht für den kleinen, hochaufgelösten Bildschirm und die Fingerbedienung optimiert sind. Auch bei Optionsfeldern muss man ganz schön zielen.
 
 Bei gering aufgelösten Bildschirmen verschieben sich die normalerweise rechts befindlichen Formulare unter den Strukturbaum, damit sie nicht zu schmal werden.
 
