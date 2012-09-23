@@ -12,7 +12,7 @@ Die Menu-Befehle im Stukturbaum können nicht nur über die rechte Maustaste akt
 
 Beides ist leider nicht perfekt: Langer Fingerdruck öffnet auf iOS-Geräten manchmal (aber nicht immer) das System-Kontextmenu für Links. Dann muss man zuerst daneben "tappen", danach kann man das Menu benutzen. Und Doppel-Tap kann dazu führen, dass der Browser auf den doppelt "getappten" Absatz zoomt, was die Übersicht vermindert. Immerhin kann man arbeiten, manchmal sogar problemlos.  
 
-Eine Weitere Möglichkeit wäre der Einsatz eines Stifts, welcher das Kontextmenu anbietet.
+Eine Weitere Möglichkeit wäre der Einsatz eines Stifts, der ein Kontextmenu anbietet.
 
 **Netzwerkverbindung unabdingbar**
 
