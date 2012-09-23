@@ -11,15 +11,14 @@ Ihr braucht einen modernen Browser. Empfehlenswert sind Google Chrome oder Firef
 * Um Populationen einer anderen Art zuzuordnen, wählt ihr im Menu der Population "zum Verschieben merken". Dann wechselt ihr zur gewünschten Art und wählt im Menu der Populationen oder einer Population die Option zum einfügen
 * Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, Abies alba ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, gibt es auch die Art Abutilon theophrasti
 
-Bitte meldet mir alle Fehler und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch) oder besser: [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
+Bitte meldet mir alle Fehler und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch) oder [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
 
 ### Braucht es die Access-Version der Anwendung noch? 
 Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
 
-* Auswertungen, Abfragen, Exporte
-* Jahresberichte erstellen
+* pdf-Datei für den Jahresbericht erstellen
 * Adressen verwalten
 * Daten für das GIS bereitstellen
 * Logins kreieren
 
-In der Access-Anwendung kann man keine Beobachtungen mehr zuordnen. Alles Andere kann man (wenn man unbedingt will) vorläufig nach wie vor noch machen. Es ist aber meine Absicht, von jetzt an die Erfassung von Daten nur noch in der Web-Anwendung zu unterstützen. Der parallele Unterhalt zweier Anwendungen ist zu aufwändig. Wenn sich AP Flora Web bewährt, werde ich ihre Funktionen aus der Access-Anwendung entfernen.
+Die bisherige Access-Anwendung funktioniert nicht mehr fehlerfrei und sollte nicht mehr verwendet werden.
