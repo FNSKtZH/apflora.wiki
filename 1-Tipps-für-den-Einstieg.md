@@ -13,12 +13,12 @@ Ihr braucht einen modernen Browser. Empfehlenswert sind Google Chrome oder Firef
 
 Bitte meldet mir alle Fehler und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch) oder [Hier auf GitHub](https://github.com/barbalex/apflora/issues) als issue. Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
 
-### Braucht es die Access-Version der Anwendung noch? 
-Ja. Aber vermutlich nur für folgende Aufgaben, und daher nur in Topos:
+### Access-Anwendung nicht mehr benutzen! 
+Sie funktioniert nicht mehr fehlerfrei und sollte nicht mehr verwendet werden. 
+
+Die nachfolgend aufgelisteten Funktionen werden nur von Topos in einer neuen Access-Anwendung verwendet:
 
 * pdf-Datei für den Jahresbericht erstellen
 * Adressen verwalten
 * Daten für das GIS bereitstellen
 * Logins kreieren
-
-Die bisherige Access-Anwendung funktioniert nicht mehr fehlerfrei und sollte nicht mehr verwendet werden.
