@@ -20,7 +20,7 @@ Die Datenbank wird nicht lokal repliziert. Arbeiten ist deshalb nur mit Netzwerk
 
 **Hohe Leistung benötigt**
 
-AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen optimiert. Einerseits lädt sie beim ersten Aufruf alle Formulare gleichzeitig. Das erzeugt eine lange Wartezeit, danach kann man dafür flüssig arbeiten. Also: Am Anfang einfach ganz lange warten, erst danach einloggen. Auf meinem iPad 3 funktioniert das gut. Mein Google Nexus Handy scheint daran zu scheitern.
+AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen optimiert. Einerseits lädt sie beim ersten Aufruf alle Formulare gleichzeitig. Wohl deshalb ist der Login-Prozess langsam und mühsam. Danach kann man aber flüssig arbeiten. Auf meinem iPad 3 funktioniert das gut. Mein Google Nexus Handy scheint daran zu scheitern.
 
 Nachdem man eine Art wählt, werden alle ihre Strukturelemente im Baum geladen. Auch dieser Vorgang belastet sowohl das mobile Gerät wie auch die Netzwerkverbindung (das spürt man auch auf dem Desktop).
 
