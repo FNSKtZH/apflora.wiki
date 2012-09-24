@@ -25,6 +25,7 @@ AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen 
 Nachdem man eine Art wählt, werden alle ihre Strukturelemente im Baum geladen. Auch dieser Vorgang belastet sowohl das mobile Gerät wie auch die Netzwerkverbindung (das spürt man auch auf dem Desktop).
 
 **Fazit**
+
 Wer Daten im Feld erfassen will, braucht wohl ein leistungsstarkes Tablett mit genügend grossem Bildschirm und muss sich auf Gebiete mit gutem Datenempfang beschränken.
 
 Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist, ob jemand tatsächlich mit AP Flora Web im Feld arbeitet und mit welchem Erfolg.
