@@ -4,7 +4,7 @@ AP Flora Web ist (nur) eingeschränkt mobilfähig, da primär für den Desktop-E
 
 Im Baum die gewünschte Zeile zu treffen klappt auf meinem iPad meistens. Manchmal trifft man aber die falsche, da die Grössen und Abstände nicht für den kleinen, hochaufgelösten Bildschirm und die Fingerbedienung optimiert sind. Auch bei Optionsfeldern muss man ganz schön zielen.
 
-Bei gering aufgelösten Bildschirmen und vielen Mobilgeräten (Ausnahme: iPhone - hält sich leider nicht an den entscheidenden Standard!) verschieben sich die normalerweise rechts befindlichen Formulare unter den Strukturbaum, damit sie nicht zu schmal werden. Das könnt ihr testen, indem ihr AP Flora Web auf dem Desktop öffnet und das Browserfenster verkleinert.
+Bei gering aufgelösten Bildschirmen und vielen Mobilgeräten verschieben sich die normalerweise rechts befindlichen Formulare unter den Strukturbaum, damit sie nicht zu schmal werden. Das könnt ihr testen, indem ihr AP Flora Web auf dem Desktop öffnet und das Browserfenster verkleinert.
 
 **Menu-Befehle**
 
