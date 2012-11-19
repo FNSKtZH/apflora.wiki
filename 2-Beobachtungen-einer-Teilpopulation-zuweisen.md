@@ -6,7 +6,7 @@
 oder:
 
 1. Artförderprogramm wählen
-2. Im Strukturbaum die gewünschte Beobachtung zu den Beobachtungen der gewünschten Teilpopulation ziehen (drag and drop)
+2. Im Strukturbaum die gewünschte Beobachtung zu den Beobachtungen der gewünschten Teilpopulation ziehen (drag and drop). Nachtrag: Drag and drop wurde ausgeschaltet, weil im externen Modul ein Fehler steckte, der das Speichern verhindern konnte
 
 oder:
 
