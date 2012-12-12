@@ -4,7 +4,7 @@ Nach einem Klick auf "Abbrechen" wird zwar die Karte angezeigt. Leider wird aber
 
 Ursache scheint ein Bug in Firefox zu sein. Andere kämpfen offenbar auch damit.
 
-Ich hab mich eine Weile mit dem Problem abgemüht und komme zum Schluss: Google Chrome benutzen.
+Ich hab mich eine Weile mit dem Problem abgemüht und komme zum Schluss: Google Chrome oder Safari benutzen.
 
 Seufz.
 
