@@ -11,4 +11,6 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wur
 * Um Populationen einer anderen Art zuzuordnen, wählt ihr im Menu der Population "zum Verschieben merken". Dann wechselt ihr zur gewünschten Art und wählt im Menu der Populationen oder einer Population die Option zum einfügen
 * Ihr werdet ein "Artförderprogramm" für Abies alba finden. Fördern wir endlich eine Art, für die nicht abgeschürft werden muss? Nein, Abies alba ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, gibt es auch die Art Abutilon theophrasti
 
-Bitte meldet mir alle Fehler und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch). Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
+### Rückmeldungen sind erwünscht
+
+Bitte meldet mir alle Fehler, Ideen und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch). Die Anwendung ist neu - es dürften noch diverse Hunde darin begraben liegen. Hunde die bellen, beissen nicht - die habe ich nämlich schon entfernt  ;-)
