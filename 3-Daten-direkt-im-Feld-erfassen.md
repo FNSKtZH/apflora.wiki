@@ -4,7 +4,7 @@ AP Flora Web ist (nur) eingeschränkt mobilfähig, da primär für den Desktop-E
 
 Im Baum die gewünschte Zeile zu treffen klappt auf meinem iPad meistens. Manchmal trifft man aber die falsche, da die Grössen und Abstände nicht für den kleinen, hochaufgelösten Bildschirm und die Fingerbedienung optimiert sind. Auch bei Optionsfeldern muss man ganz schön zielen.
 
-Bei gering aufgelösten Bildschirmen und vielen Mobilgeräten verschieben sich die normalerweise rechts befindlichen Formulare unter den Strukturbaum, damit sie nicht zu schmal werden. Das könnt ihr testen, indem ihr AP Flora Web auf dem Desktop öffnet und das Browserfenster verkleinert.
+Bei gering aufgelösten Bildschirmen und vielen Mobilgeräten verschieben sich die normalerweise rechts befindlichen Formulare unter den Strukturbaum, damit sie nicht zu schmal werden. Das könnt ihr testen, indem ihr auf dem Desktop das Browserfenster verkleinert.
 
 **Menu-Befehle**
 
@@ -20,10 +20,10 @@ Die Datenbank wird nicht lokal repliziert. Arbeiten ist deshalb nur mit Netzwerk
 
 **Hohe Leistung benötigt**
 
-AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen optimiert. Einerseits lädt sie beim ersten Aufruf alle Formulare gleichzeitig. Der Login-Prozess dauert eine Weile. Danach kann man aber flüssig arbeiten. Auf meinem iPad 3 und meinem Google Nexus handy funktionierte das beim Test gut.
+AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen optimiert. Einerseits lädt sie beim ersten Aufruf alle Formulare gleichzeitig. Der Login-Prozess dauert eine Weile. Danach kann man aber flüssig arbeiten. Auf meinem iPad 3 und meinem Google Nexus Smartphone funktioniert das gut.
 
 **Fazit**
 
-Wer Daten im Feld erfassen will, braucht wohl ein leistungsstarkes Tablett mit genügend grossem Bildschirm oder ein Smartphone mit Stifteingabe und muss sich auf Gebiete mit gutem Datenempfang beschränken.
+Wer Daten im Feld erfassen will, braucht wohl ein aktuelles Tablett mit genügend grossem Bildschirm oder ein Smartphone mit Stifteingabe und muss sich auf Gebiete mit gutem Datenempfang beschränken.
 
 Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist, ob jemand tatsächlich mit AP Flora Web im Feld arbeitet und mit welchem Erfolg.
