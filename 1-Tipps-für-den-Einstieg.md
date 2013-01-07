@@ -1,5 +1,5 @@
 ### Technische Voraussetzungen
-Ihr braucht einen modernen Browser. Empfehlenswert sind Google Chrome oder Firefox, mit denen wurde AP Flora Web entwickelt. Safari auf Mac OsX scheint zu funktionieren. Überraschenderweise funktioniert die AP Flora Web auf dem Internet Explorer nicht, nicht einmal in der Version 10.
+Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wurde AP Flora Web entwickelt. Firefox und Safari auf Mac OsX scheinen [mit einer Ausnahme](https://github.com/barbalex/apflora/wiki/Hilfe:-Bei-den-Karten-kommt-ein-Anmeldefenster) zu funktionieren. Überraschenderweise funktioniert die AP Flora Web auf dem Internet Explorer nicht einmal in der Version 10.
 
 ### Was müsst ihr wissen, um Arbeiten zu können?
 
