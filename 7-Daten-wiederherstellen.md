@@ -1,4 +1,5 @@
 Dazu wird mysqldumper verwendet:
+
 1. www.mysqldumper.barbalex.ch aufrufen
 1. Anmelden
 1. Menu "Wiederherstellung" wählen
