@@ -3,7 +3,7 @@ Dazu wird mysqldumper verwendet:
 1. www.mysqldumper.barbalex.ch aufrufen
 1. Anmelden
 1. Menu "Wiederherstellung" wählen
-1. Gewünschte Sicherungsdatei wählen. Falls sie nicht verfügbar sein sollte, kann man sie im Menu "Verwalten" uploaden. Die letzten drei Sicherungen werden auf dem Webserver behalten, ältere jeweils gelöscht. Täglich um Mitternacht werden die Sicherungen in meine Dropbox kopiert, d.h. ältere Versionen habe ich immer verfügbar
+1. Gewünschte Sicherungsdatei wählen. Falls sie nicht verfügbar sein sollte, kann man sie im Menu "Verwalten" uploaden. Die letzten drei Sicherungen werden auf dem Webserver behalten, ältere jeweils gelöscht. Täglich um Mitternacht werden die Sicherungen erstellt und in meine Dropbox kopiert, d.h. ältere Versionen habe ich immer verfügbar
 1. "Wiederherstellen bestimmter Tabellen" wählen
 1. die 45 Tabellen wählen, welche Daten enthalten (erste drei Buchstaben "tbl" - Views beginnen mit "v")
 1. Warten, bis die Tabellen hergestellt sind (dauert sehr lange)
