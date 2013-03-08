@@ -9,3 +9,5 @@ Ich hab mich eine Weile mit dem Problem abgemüht und komme zum Schluss: Google 
 Seufz.
 
 Stand: 12.12.2012
+
+Update im März 2013: Der Bug scheint in Firefox nicht mehr zu existieren! Meines Wissens ist Firefox für ApFloraDb somit wieder vollumfänglich geeignet.
