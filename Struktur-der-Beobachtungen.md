@@ -13,8 +13,12 @@ Zweck:
 
 Beobachtungen einer Art können aus der Anwendung heraus pro Art "importiert" werden.
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobImportiert") vereinigt. Benötigte Felder:
+* NO_NOTE
+* IdEvab
+* NO_ISFS
 * Jahr
 * Datum
+* Autor
 
 Hoffentlich müssen nicht alle Felder kopiert werden - entscheidend ist, wie effizient ein einzelner Datensatz aus der riesengrossen Tabelle geholt werden kann.
 
@@ -35,3 +39,9 @@ Struktur von tblBeob:
 * VerifBem: Bemerkungen zur Verifikation
 * Artwert (rein informativ)
 * MutWer, MutWann: Dokumentiert die letzte Änderung
+
+# Neuere Beobachtungen bereitstellen
+Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Müssen diese alten behalten werden? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen.
+
+Dann werden die neuen in die zuvor geleerte Tabelle geladen.
+Danach werden für alle Arten, die in ApFloraDb enthalten sind, die Infos in "tblBeobImportiert" importiert.
