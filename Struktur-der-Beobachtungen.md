@@ -13,7 +13,7 @@ Zweck:
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle in einer Liste enthalten sind
 
-Infos der ApFloraDb werden separat gespeichert
+Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert. Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora. Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
 Zweck: 
 * Klare Trennung der Daten
-* Kleinere und schnelle Datensicherungen
+* Kleinere, einfache und schnelle Datensicherungen
