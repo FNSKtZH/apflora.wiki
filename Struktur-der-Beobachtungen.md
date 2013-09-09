@@ -39,6 +39,7 @@ Zweck:
 Struktur von tblBeob:
 * BeobId: NO_NOTE oder IdEvab
 * Herkunft: "Info Flora" oder "EvAB"
+* TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
 * Verif: verifiziert (ja oder nein). Ja heisst: Beobachtung wurde nicht verworfen
 * VerifBem: Bemerkungen zur Verifikation
 * Artwert (rein informativ)
