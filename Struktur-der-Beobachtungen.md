@@ -3,7 +3,7 @@ Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langf
 ***
 
 
-Original-Beobachtungen sind in eigener Tabelle.
+**Original-Beobachtungen sind in eigener Tabelle**.
 Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") getrennt.
 EvAB-Beobachtungen sind ungefähr in der Struktur enthalten, in dem sie an die nationalen Zentren geliefert werden (leider muss die Darstellung angepasst werden, da sie original etwas eigenartig ist).
 
@@ -11,7 +11,7 @@ Zweck:
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
 * Dabei ist klar ersichtlich, wenn an der Struktur etwas geändert hat
 
-Beobachtungen einer Art können aus der Anwendung heraus pro Art "importiert" werden.
+**Beobachtungen einer Art können aus der Anwendung heraus pro Art "importiert" werden**.
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobImportiert") vereinigt. Benötigte Felder:
 * NO_NOTE
 * IdEvab
@@ -26,7 +26,7 @@ Zweck:
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit beim Anzeigen und Zuweisen höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
-Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert ("tblBeob"). Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora. Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
+**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** ("tblBeob"). Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora. Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
 
 Zweck: 
 * Klare Trennung der Daten nach Zuständigkeit
