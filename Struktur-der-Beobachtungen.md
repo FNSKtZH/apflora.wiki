@@ -2,17 +2,20 @@ Das ist noch nicht (ganz) so implementiert
 Original-Beobachtungen sind in eigener Tabelle.
 Info Spezies und EvAB getrennt.
 EvAB-Beobachtungen sind ungefähr in der Struktur enthalten, in dem sie an die nationalen Zentren geliefert werden.
+
 Zweck: 
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
 * Dabei ist klar ersichtlich, wenn an der Struktur etwas geändert hat
 
 Beobachtungen einer Art können aus der Anwendung heraus "importiert" werden.
 Dabei werden Info Spezies und EvAB in einer anderen Tabelle vereinigt.
+
 Zweck: 
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle in einer Liste enthalten sind
 
 Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert. Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora. Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
+
 Zweck: 
 * Klare Trennung der Daten
 * Kleinere, einfache und schnelle Datensicherungen
