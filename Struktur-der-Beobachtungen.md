@@ -28,9 +28,9 @@ Zweck:
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit beim Anzeigen und Zuweisen höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
-**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** ("tblBeob")
+**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
 
-Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora. Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
+Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora, in der Tabelle "tblBeob". Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
 
 Zweck: 
 * Klare Trennung der Daten nach Zuständigkeit
