@@ -22,21 +22,23 @@ Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabe
 * Datum
 * Autor
 
-Hoffentlich müssen nicht alle Felder kopiert werden - entscheidend ist, wie effizient ein einzelner Datensatz aus den riesengrossen Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geholt werden kann.
+Zweck:
+* Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht zugeordnete, verworfene)
+* Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
+* Einfaches Arbeiten mit Beobachtungen, da sie alle (von EvAB und von Info Spezies) in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
-Zweck: 
-* Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit beim Anzeigen und Zuweisen höher
-* Einfaches Arbeiten mit Beobachtungen, da sie alle in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
+Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen. Sollte sich das als zu langsam herausstellen, müssten alle Felder in die Tabelle "tblBeobImportiert" kopiert werden.
 
 **Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
 
-Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora, in der Tabelle "tblBeob". Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
+Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora, in der Tabelle "tblBeobZuordnung". Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
 
 Zweck: 
 * Klare Trennung der Daten nach Zuständigkeit
 * Kleinere, einfache und schnelle Datensicherungen
+* Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit im Rahmen der ApFlora in der Tabelle "tblBeobZuordnung" steckt
 
-Struktur von tblBeob:
+Struktur von tblBeobZuordnung:
 * BeobId: NO_NOTE oder IdEvab
 * Herkunft: "Info Flora" oder "EvAB"
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
@@ -47,6 +49,6 @@ Struktur von tblBeob:
 
 **Neuere Beobachtungen bereitstellen** geht so:
 
-1. Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen.
-1. Dann werden die neuen in die zuvor geleerte Tabelle geladen.
-1. Danach werden für alle Arten, die in ApFloraDb enthalten sind, die Infos in "tblBeobImportiert" importiert.
+1. Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
+1. Dann werden die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen
+1. Danach werden für alle Arten, die in ApFloraDb enthalten sind, die entsprechenden Daten in "tblBeobImportiert" importiert
