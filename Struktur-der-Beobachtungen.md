@@ -3,16 +3,16 @@ Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langf
 ***
 In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen ausgewertet werden. Sie werden verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet. Die Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB Master).
 
-**Original-Beobachtungen sind in eigener Tabelle**
+**Original-Beobachtungen separat gespeichert**
 
-Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") getrennt.
-EvAB-Beobachtungen sind in der Struktur enthalten, in dem sie von der EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (vExportZDSF). Die Daten von Info Spezies sind in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. Am Einfachsten werden die Daten mit dem Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) direkt von Access aus in die MySql-Datenbank übertragen. 
+Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") werden getrennt gespeichert.
+EvAB-Beobachtungen in der Struktur, in der sie von EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (Abfrage vExportZDSF). Die Daten von Info Spezies in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. Am einfachsten werden die Daten mit dem Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) von Access in die MySql-Datenbank geladen. 
 
 Zweck: 
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
-* Dabei ist klar ersichtlich, wenn an der Struktur etwas geändert hat
+* Dabei ist klar ersichtlich, wenn an der Datenstruktur etwas geändert hat
 
-**Beobachtungen einer Art können aus der Anwendung heraus pro Art "importiert" werden**
+**Beobachtungen einer Art können in die Anwendung "importiert" werden**
 
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobImportiert") vereinigt. Benötigte Felder:
 * NO_NOTE
@@ -31,12 +31,12 @@ Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen
 
 **Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
 
-Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora, in der Tabelle "tblBeobZuordnung". Die Original-Beobachtungen und deren vereinigte Exporte hingegen liegen in einer separaten Datenbank.
+Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora, in der Tabelle "tblBeobZuordnung". Die Original-Beobachtungen und deren vereinigten Exporte hingegen liegen in einer separaten Datenbank.
 
 Zweck: 
 * Klare Trennung der Daten nach Zuständigkeit
 * Kleinere, einfache und schnelle Datensicherungen
-* Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit im Rahmen der ApFlora in der Tabelle "tblBeobZuordnung" steckt
+* Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
 
 Struktur von tblBeobZuordnung:
 * BeobId: NO_NOTE oder IdEvab
