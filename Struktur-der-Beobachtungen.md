@@ -1,8 +1,11 @@
 Das ist noch nicht (ganz) so implementiert
 
-Original-Beobachtungen sind in eigener Tabelle
-Info Spezies und EvAB getrennt
-EvAB-Beobachtungen sind im Format enthalten, in dem sie an die nationalen Zentren geliefert werden
+Original-Beobachtungen sind in eigener Tabelle.
+
+Info Spezies und EvAB getrennt.
+
+EvAB-Beobachtungen sind im Format enthalten, in dem sie an die nationalen Zentren geliefert werden.
+
 Zweck: 
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
 * Dabei ist klar ersichtlich, wenn an der Struktur etwas geändert hat
