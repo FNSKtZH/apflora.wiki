@@ -22,7 +22,7 @@ Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabe
 * Datum
 * Autor
 
-Hoffentlich müssen nicht alle Felder kopiert werden - entscheidend ist, wie effizient ein einzelner Datensatz aus der riesengrossen Tabelle geholt werden kann.
+Hoffentlich müssen nicht alle Felder kopiert werden - entscheidend ist, wie effizient ein einzelner Datensatz aus den riesengrossen Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geholt werden kann.
 
 Zweck: 
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit beim Anzeigen und Zuweisen höher
