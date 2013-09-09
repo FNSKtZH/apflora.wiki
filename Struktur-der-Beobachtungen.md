@@ -6,7 +6,7 @@ Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langf
 **Original-Beobachtungen sind in eigener Tabelle**
 
 Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") getrennt.
-EvAB-Beobachtungen sind in der Struktur enthalten, in dem sie von der EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (vExportZDSF). Die Daten von Info Spezies sind in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. Am Einfachsten werden die Daten mit dem Programm (MS Access To MySQL)[http://www.bullzip.com/products/a2m/info.php] direkt von Access aus in die MySql-Datenbank übertragen.
+EvAB-Beobachtungen sind in der Struktur enthalten, in dem sie von der EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (vExportZDSF). Die Daten von Info Spezies sind in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. Am Einfachsten werden die Daten mit dem Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) direkt von Access aus in die MySql-Datenbank übertragen.
 
 Zweck: 
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
