@@ -1,7 +1,11 @@
 Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langfristig der Dokumentation.
 
 ***
+In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen ausgewertet werden. Dazu werden sie verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet.
 
+Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB Master).
+
+Nachfolgend wird dargelegt, wie die Verifizierung und Zuordnung von Beobachtungen organisiert wird.
 
 **Original-Beobachtungen sind in eigener Tabelle**
 
