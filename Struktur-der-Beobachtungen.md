@@ -1,5 +1,8 @@
 Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langfristig der Dokumentation.
 
+***
+
+
 Original-Beobachtungen sind in eigener Tabelle.
 Info Spezies und EvAB getrennt.
 EvAB-Beobachtungen sind ungefähr in der Struktur enthalten, in dem sie an die nationalen Zentren geliefert werden.
