@@ -1,5 +1,4 @@
 Das ist noch nicht (ganz) so implementiert
-
 Original-Beobachtungen sind in eigener Tabelle.
 
 Info Spezies und EvAB getrennt.
