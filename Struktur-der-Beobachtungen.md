@@ -41,7 +41,6 @@ Struktur von tblBeob:
 * MutWer, MutWann: Dokumentiert die letzte Änderung
 
 # Neuere Beobachtungen bereitstellen
-Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Müssen diese alten behalten werden? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen.
-
-Dann werden die neuen in die zuvor geleerte Tabelle geladen.
-Danach werden für alle Arten, die in ApFloraDb enthalten sind, die Infos in "tblBeobImportiert" importiert.
+1. Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen.
+1. Dann werden die neuen in die zuvor geleerte Tabelle geladen.
+1. Danach werden für alle Arten, die in ApFloraDb enthalten sind, die Infos in "tblBeobImportiert" importiert.
