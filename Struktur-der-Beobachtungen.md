@@ -1,7 +1,7 @@
 Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langfristig der Dokumentation.
 
 ***
-In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen ausgewertet werden. Sie werden verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet. Die Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB Master).
+In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen ausgewertet werden. Sie werden verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet. Die Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB).
 
 **Original-Beobachtungen separat gespeichert**
 
@@ -11,6 +11,7 @@ EvAB-Beobachtungen in der Struktur, in der sie von EvabGeoDB_Master.mdb an die n
 Zweck: 
 * Beobachtungen können einfach mit aktuelleren ersetzt werden
 * Dabei ist klar ersichtlich, wenn an der Datenstruktur etwas geändert hat
+* Bei Bedarf können auch Beobachtungen aus einer einzelnen EvAB-DB angefügt werden
 
 **Beobachtungen einer Art können in die Anwendung "importiert" werden**
 
@@ -23,7 +24,7 @@ Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabe
 * Autor
 
 Zweck:
-* Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht zugeordnete, verworfene)
+* Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht zugeordnete, verworfene bzw. nicht zuordbare)
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle (von EvAB und von Info Spezies) in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
@@ -43,6 +44,7 @@ Struktur von tblBeobZuordnung:
 * Herkunft: "Info Flora" oder "EvAB"
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
 * Verif: verifiziert (ja oder nein). Ja heisst: Beobachtung wurde nicht verworfen
+* oder: Bewertung (sicher bestimmt?), gemäss Tabelle Topos. Zu diskutieren.
 * VerifBem: Bemerkungen zur Verifikation
 * Artwert (rein informativ)
 * MutWer, MutWann: Dokumentiert die letzte Änderung
