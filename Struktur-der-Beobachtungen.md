@@ -41,11 +41,10 @@ Zweck:
 
 Struktur von tblBeobZuordnung:
 * BeobId: NO_NOTE oder IdEvab
-* Herkunft: "Info Flora" oder "EvAB"
+* Herkunft: "Info Spezies" oder "EvAB"
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
-* Verif: verifiziert (ja oder nein). Ja heisst: Beobachtung wurde nicht verworfen
-* oder: Bewertung (sicher bestimmt?), gemäss Tabelle Topos. Zu diskutieren.
-* VerifBem: Bemerkungen zur Verifikation
+* NichtZuordnen: Diese Beobachtung kann keiner Teilpopulation zugeordnet werden. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
+* Bemerkungen: Bemerkungen zur Zuordnung
 * Artwert (rein informativ)
 * MutWer, MutWann: Dokumentiert die letzte Änderung
 
@@ -54,4 +53,4 @@ Struktur von tblBeobZuordnung:
 1. aus "tblBeobInfoSpezies" alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM `tblBeobInfoSpezies` WHERE `ZH_GUID` is not null"
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 1. Dann werden die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Es empfiehlt sich, die in "tblBeobInfoSpezies" enthaltenen, aus EvAB stammenden Daten zu löschen, um Doppel zu verhindern
-1. Danach werden für alle Arten, die in ApFloraDb enthalten sind, die entsprechenden Daten in "tblBeobImportiert" importiert
+1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobImportiert" importiert
