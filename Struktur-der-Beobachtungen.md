@@ -51,6 +51,7 @@ Struktur von tblBeobZuordnung:
 
 **Neuere Beobachtungen bereitstellen** geht so:
 
-1. Zuerst sind neue und alte zu vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
+1. aus "tblBeobInfoSpezies" alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM `tblBeobInfoSpezies` WHERE `ZH_GUID` is not null"
+1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 1. Dann werden die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Es empfiehlt sich, die in "tblBeobInfoSpezies" enthaltenen, aus EvAB stammenden Daten zu löschen, um Doppel zu verhindern
 1. Danach werden für alle Arten, die in ApFloraDb enthalten sind, die entsprechenden Daten in "tblBeobImportiert" importiert
