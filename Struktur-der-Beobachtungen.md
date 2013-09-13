@@ -16,11 +16,10 @@ Zweck:
 **Beobachtungen einer Art können in die Anwendung "importiert" werden**
 
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobBereitgestellt") vereinigt. Benötigte Felder:
-* NO_NOTE
-* NO_NOTE_PROJET (= ID aus EvAB)
-* NO_ISFS
-* Jahr
-* Datum
+* NO_NOTE (indiziert)
+* NO_NOTE_PROJET (= ID aus EvAB) (indiziert)
+* NO_ISFS (indiziert)
+* Datum (indiziert)
 * Autor
 
 Zweck:
@@ -28,7 +27,7 @@ Zweck:
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle (von EvAB und von Info Spezies) in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
-Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen. Sollte sich das als zu langsam herausstellen, müssten alle Felder in die Tabelle "tblBeobBereitgestellt" kopiert werden.
+Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen.
 
 **Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
 
@@ -40,16 +39,16 @@ Zweck:
 * Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
 
 Struktur von tblBeobZuordnung:
-* NO_NOTE
-* NO_NOTE_PROJET (= ID aus EvAB)
-* TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
+* NO_NOTE (indiziert)
+* NO_NOTE_PROJET (= ID aus EvAB) (indiziert)
+* TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet (indiziert)
 * NichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
 * Bemerkungen: Bemerkungen zur Zuordnung
 * MutWer, MutWann: Dokumentiert die letzte Änderung
 
 **Neuere Beobachtungen bereitstellen** geht so:
 
-1. aus "tblBeobInfoSpezies" alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM `tblBeobInfoSpezies` WHERE `ZH_GUID` is not null"
+1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM `tblBeobInfoSpezies` WHERE `ZH_GUID` is not null"
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
-1. Dann werden die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Es empfiehlt sich, die in "tblBeobInfoSpezies" enthaltenen, aus EvAB stammenden Daten zu löschen, um Doppel zu verhindern
+1. Dann werden die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Sollte sich die Datenstruktur verändert haben: Tabelle(n) neu erstellen. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Feldern verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (extra deswegen wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
 1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobImportiert" importiert
