@@ -43,9 +43,8 @@ Struktur von tblBeobZuordnung:
 * BeobId: NO_NOTE oder IdEvab
 * Herkunft: "Info Spezies" oder "EvAB"
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
-* NichtZuordnen: Diese Beobachtung kann keiner Teilpopulation zugeordnet werden. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
+* NichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
 * Bemerkungen: Bemerkungen zur Zuordnung
-* Artwert (rein informativ)
 * MutWer, MutWann: Dokumentiert die letzte Änderung
 
 **Neuere Beobachtungen bereitstellen** geht so:
