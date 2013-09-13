@@ -15,9 +15,9 @@ Zweck:
 
 **Beobachtungen einer Art können in die Anwendung "importiert" werden**
 
-Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobImportiert") vereinigt. Benötigte Felder:
+Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabelle ("tblBeobBereitgestellt") vereinigt. Benötigte Felder:
 * NO_NOTE
-* IdEvab
+* NO_NOTE_PROJET (= ID aus EvAB)
 * NO_ISFS
 * Jahr
 * Datum
@@ -28,7 +28,7 @@ Zweck:
 * Da nur die Daten der bearbeiteten Arten enthalten sind, ist die Tabelle viel kleiner (ca. Faktor 25!) und die Arbeitsgeschwindigkeit höher
 * Einfaches Arbeiten mit Beobachtungen, da sie alle (von EvAB und von Info Spezies) in einer Liste enthalten sind und nicht während der Arbeit mittels Union-Abfragen vereinigt werden müssen
 
-Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen. Sollte sich das als zu langsam herausstellen, müssten alle Felder in die Tabelle "tblBeobImportiert" kopiert werden.
+Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen. Sollte sich das als zu langsam herausstellen, müssten alle Felder in die Tabelle "tblBeobBereitgestellt" kopiert werden.
 
 **Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
 
