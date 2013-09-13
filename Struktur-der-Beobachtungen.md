@@ -41,7 +41,7 @@ Zweck:
 
 Struktur von tblBeobZuordnung:
 * NO_NOTE
-* IdEvab
+* NO_NOTE_PROJET (= ID aus EvAB)
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
 * NichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
 * Bemerkungen: Bemerkungen zur Zuordnung
