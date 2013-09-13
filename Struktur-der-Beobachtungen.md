@@ -40,8 +40,8 @@ Zweck:
 * Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
 
 Struktur von tblBeobZuordnung:
-* BeobId: NO_NOTE oder IdEvab
-* Herkunft: "Info Spezies" oder "EvAB"
+* NO_NOTE
+* IdEvab
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet
 * NichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
 * Bemerkungen: Bemerkungen zur Zuordnung
