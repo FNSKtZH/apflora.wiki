@@ -1,7 +1,7 @@
 Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langfristig der Dokumentation.
 
 ***
-In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen ausgewertet werden. Sie werden verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet. Die Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB).
+In ApFloraDb sollen bei den wichtigsten Förderarten vorhandene Beobachtungen beurteilt werden. Sie werden verifiziert und entweder verworfen oder einer Teilpopulation zugeordnet. Die Beobachtungsdaten stammen von Info Spezies und von der FNS (EvAB).
 
 **Original-Beobachtungen separat gespeichert**
 
@@ -23,7 +23,7 @@ Dabei werden grundlegende Felder aus Info Spezies und EvAB in einer anderen Tabe
 * Autor
 
 Zweck:
-* Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht zugeordnete, verworfene bzw. nicht zuordbare)
+* Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht beurteilte, nicht zugeordnete)
 * Da nur die Daten der bearbeiteten Arten enthalten sind, und darin nur die für die Anzeige in einer Liste benötigten Felder, ist die Tabelle um Grössenordnungen kleiner (ca. Faktor 100!) und die Arbeitsgeschwindigkeit entsprechend höher
 * Einfaches Arbeiten, da die Beobachtungen von EvAB und von Info Spezies in einer Liste enthalten sind
 
@@ -52,4 +52,4 @@ Struktur von tblBeobZuordnung:
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltene View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: "NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)".
 1. Dann werden auf dem Webserver in MySql die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) von Access in die MySql-Datenbank genutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
-1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobBereitgestellt" importiert bzw. bereitgestellt
+1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobBereitgestellt" bereitgestellt
