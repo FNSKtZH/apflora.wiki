@@ -6,6 +6,7 @@ MySql-Datenbank konfigurieren:
 
 1. Aus einer sql-Dumpfile die Datenbank wiederherstellen, ABER OHNE DIE VIEWS. Das Wiederherstellen der Views scheitert, weil hier Abhängigkeiten bestehen und das Dumpfile sie nicht in der richtigen Reihenfolge erstellt
 1. Die Views können erstellt werden, indem aus dem File sql\ViewsGenerieren.sql der gesammte sql-Code von Zeile 1 bis zur ersten Sternlinie ca. auf Zeile 1130 ausgeführt wird
-1. Last but not least: Triggers aus "sql\Triggers.sql" einrichten
+1. Triggers aus "sql\Triggers.sql" einrichten
+1. Beobachtungen bereitstellen
 
 Dieser Beschrieb sollte überprüft und präzisiert werden, wenn ich das das nächste Mal selber mache.
