@@ -1,4 +1,4 @@
-1. Die Dateien aus dem geklonten Repo per ftp auf den Webserver kopieren
+1. Die Dateien aus dem geklonten Repo (siehe [Entwicklungsumgebung einrichten](https://github.com/barbalex/apflora/wiki/Entwicklungsumgebung-einrichten)) per ftp auf den Webserver kopieren
 1. Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in "sql\ViewsGenerieren.sql")
 1. Auf dem Webserver muss die MySql-Datenbank konfiguriert werden
 
