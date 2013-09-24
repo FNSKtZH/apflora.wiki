@@ -6,7 +6,7 @@ MySql-Datenbank konfigurieren:
 
 1. Bestehendes sql-Dumpfile benutzten oder eines so erstellen
 1. Datenbank [nach dieser Anleitung](https://github.com/barbalex/apflora/wiki/7-Daten-wiederherstellen) herstellen, inkl. Views
-1. Triggers aus "sql\Triggers.sql" einrichten
+1. Triggers aus "[sql\Triggers.sql](https://github.com/barbalex/apflora/blob/master/sql/Triggers.sql)" einrichten
 1. Beobachtungen bereitstellen
 
 Dieser Beschrieb sollte überprüft und präzisiert werden, wenn ich das das nächste Mal selber mache.
