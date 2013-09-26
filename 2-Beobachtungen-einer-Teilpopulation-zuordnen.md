@@ -50,7 +50,7 @@ Dabei werden grundlegende Felder aus Info Spezies und EvAB in der Tabelle "tblBe
 Zweck:
 * Mit dieser Tabelle werden die Darstellungen der Beobachtungen im Strukturbaum aufgebaut (bei: Teilpopulationen, nicht beurteilte, nicht zuzuordnende)
 * Da nur die Daten der für die Anzeige in einer Liste benötigten Felder enthalten sind, ist die Tabelle viel kleiner und die Arbeitsgeschwindigkeit entsprechend höher
-* Die Felder Autor und Datum müssen sind schon aus mehreren Originalfeldern zusammengesetzt, d.h. sie müssen nicht bei jeder Abfrage zusammengesetzt werden
+* Die Felder Autor und Datum sind schon aus mehreren Originalfeldern zusammengesetzt, d.h. sie müssen nicht bei jeder Abfrage zusammengesetzt werden
 * Einfaches Arbeiten, da die Beobachtungen von EvAB und von Info Spezies in einer Liste enthalten sind
 
 Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird dann direkt auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen.
