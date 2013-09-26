@@ -2,7 +2,13 @@ Bei den wichtigsten Förderarten werden gemeldete Beobachtungen beurteilt. Sie w
 
 Verworfen werden Beobachtungen in der Regel, wenn:
 - sie nicht (genau genug) lokalisiert werden können oder
-- die Artbestimmung (zu) unsicher ist 
+- die Artbestimmung (zu) unsicher ist
+
+## Inhalt ##
+* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#so-wirds-gemacht">So wird's gemacht</a>
+* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#verfügbare-beobachtungen">Verfügbare Beobachtungen</a>
+* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#Datenstruktur">Datenstruktur</a>
+* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-bereitstellen">Neuere Beobachtungen bereitstellen</a>
 
 ### So wird's gemacht:
 Im Formular:
