@@ -1,3 +1,5 @@
+Bei den wichtigsten Förderarten sollen vorhandene Beobachtungen beurteilt werden. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet. 
+
 ### So wird's gemacht:
 Im Formular:
 
@@ -21,10 +23,6 @@ Im September 2013 wurden alle Beobachtungen der Info Spezies und der Fachstelle 
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von Access aus in die AP Flora Datenbank importiert und anschliessend in [AP Flora Web](http://www.apflora.barbalex.ch) zugeordnet werden. Vorübergehend könnt ihr [mir](mailto: alex@barbalex.ch) eure EvAB-GeoDB's schicken. Mittelfristig kann das auch Topos machen.
 
 ### Datenstruktur der Beobachtungen
-Das ist noch nicht (ganz) so implementiert und dient momentan der Planung, langfristig der Dokumentation.
-
-***
-Bei den wichtigsten Förderarten sollen vorhandene Beobachtungen beurteilt werden. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet. Die Beobachtungen stammen von Info Spezies und von der FNS (EvAB), Stand September 2013.
 
 **Original-Beobachtungen separat gespeichert**
 
