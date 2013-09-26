@@ -7,7 +7,7 @@ Verworfen werden Beobachtungen in der Regel, wenn:
 ## Inhalt ##
 * <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#so-wirds-gemacht">So wird's gemacht</a>
 * <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#verfügbare-beobachtungen">Verfügbare Beobachtungen</a>
-* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#Datenstruktur">Datenstruktur</a>
+* <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#datenstruktur">Datenstruktur</a>
 * <a href="https://github.com/barbalex/apflora/wiki/2-Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-bereitstellen">Neuere Beobachtungen bereitstellen</a>
 
 ### So wird's gemacht:
