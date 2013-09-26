@@ -75,7 +75,9 @@ Zweck:
 * Klare Trennung der Daten nach Zuständigkeit
 * Kleinere, einfachere und schnellere Datensicherung bzw. -wiederherstellung, da die Beobachtungen nicht mit gesichert werden müssen (da es sich um hunderttausende Datensätze handelt, würde das die Sicherungsdateien massiv aufblähen)
 
-**Neuere Beobachtungen bereitstellen** geht so:
+### Neuere Beobachtungen bereitstellen
+
+geht so:
 
 1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null"
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
