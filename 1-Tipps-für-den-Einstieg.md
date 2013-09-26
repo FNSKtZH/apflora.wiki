@@ -9,7 +9,7 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wur
 * Die Menubefehle erscheinen, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt. Mit dem Finger: lange drücken oder doppelt tippen
 * Ein Teil der Objekte können verschoben werden: Teilpopulationen, Massnahmen, Feldkontrollen, Freiwilligen-Kontrollen und Beobachtungen. Das geht auch mit drag and drop im Strukturbaum (Nachtrag vom 19.11.2012: Drag and drop ist zur Zeit abgestellt, weil im verwendeten externen Modul ein Fehler steckt, der das Speichern verhindern konnte)
 * Um Populationen einer anderen Art zuzuordnen, wählt ihr im Menu der Population "zum Verschieben merken". Dann wechselt ihr zur gewünschten Art und wählt im Menu der Populationen oder einer Population die Option zum einfügen
-* Abies alba ist zum Testen geeignet, da sie offensichtlich nicht gefördert werden soll und zuoberst im Alphabet ist. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, ist auch Abutilon theophrasti Testart
+* Abies alba ist Testart. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, ist auch Abutilon theophrasti Testart
 
 ### Rückmeldungen sind erwünscht
 
