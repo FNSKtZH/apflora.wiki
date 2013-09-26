@@ -1,4 +1,8 @@
-Bei den wichtigsten Förderarten werden gemeldete Beobachtungen beurteilt. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet. 
+Bei den wichtigsten Förderarten werden gemeldete Beobachtungen beurteilt. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet.
+
+Verworfen werden Beobachtungen in der Regel, weil:
+- sie nicht lokalisiert werden können oder
+- die Artbestimmung (zu) unsicher ist 
 
 ### So wird's gemacht:
 Im Formular:
