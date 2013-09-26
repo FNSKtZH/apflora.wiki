@@ -28,7 +28,7 @@ Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/
 
 ### Datenstruktur
 
-**Original-Beobachtungen separat gespeichert**
+**Original-Beobachtungen nach Herkunft separat gespeichert**
 
 Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") werden getrennt gespeichert.
 EvAB-Beobachtungen in der Struktur, in der sie von EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (Abfrage "vExportZDSF"). Die Daten von Info Spezies in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. 
@@ -55,22 +55,25 @@ Zweck:
 
 Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird dann direkt auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen.
 
-**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert**
-
-Und zwar in derselben Datenbank, wie die übrigen Daten der ApFlora ("alexande_apflora"), in der Tabelle "tblBeobZuordnung". Die Original-Beobachtungen und deren vereinigten Exporte hingegen liegen in einer separaten Datenbank ("alexande_beob").
+**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** und zwar in der Tabelle "tblBeobZuordnung".
 
 Zweck: 
-* Klare Trennung der Daten nach Zuständigkeit
-* Kleinere, einfache und schnelle Datensicherungen
 * Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
 
 Struktur von tblBeobZuordnung:
-* NO_NOTE (indiziert)
-* NO_NOTE_PROJET (= ID aus EvAB) (indiziert)
+* NO_NOTE (indiziert, ID aus Info Spezies oder ID aus EvAB)
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet (indiziert)
 * BeobNichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
 * BeobBemerkungen: Bemerkungen zur Zuordnung
 * MutWer, MutWann: Dokumentiert die letzte Änderung
+
+**Nicht bearbeitete Originaldaten liegen in separater Datenbank**
+
+Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") sowie die bereitgestellten Daten ("tblBeobBereitgestellt") liegen in der Datenbank "alexande_beob". Alle Daten von AP Flora selbst liegen in der Datenbank "alexande_apflora".
+
+Zweck: 
+* Klare Trennung der Daten nach Zuständigkeit
+* Kleinere, einfachere und schnellere Datensicherung bzw. -wiederherstellung, da die Beobachtungen nicht mit gesichert werden müssen (da es sich um hunderttausende Datensätze handelt, würde das die Sicherungsdateien massiv aufblähen)
 
 **Neuere Beobachtungen bereitstellen** geht so:
 
