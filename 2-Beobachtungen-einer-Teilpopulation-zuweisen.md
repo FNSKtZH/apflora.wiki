@@ -1,4 +1,4 @@
-Bei den wichtigsten Förderarten sollen vorhandene Beobachtungen beurteilt werden. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet. 
+Bei den wichtigsten Förderarten werden gemeldete Beobachtungen beurteilt. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet. 
 
 ### So wird's gemacht:
 Im Formular:
