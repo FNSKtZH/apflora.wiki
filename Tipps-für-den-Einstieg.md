@@ -15,6 +15,5 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wur
 * Um Populationen einer anderen Art zuzuordnen, wählt ihr im Menu der Population "zum Verschieben merken". Dann wechselt ihr zur gewünschten Art und wählt im Menu der Populationen oder einer Population die Option zum einfügen
 * Abies alba ist Testart. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, ist auch Abutilon theophrasti Testart
 
-### Rückmeldungen sind erwünscht
 
 Bitte [meldet mir](mailto: alex@barbalex.ch) alle Fehler, Ideen und Verbesserungsvorschläge.
