@@ -30,7 +30,7 @@ oder auf dem Luftbild:
 ### Verfügbare Beobachtungen
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
 
-Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von der Access-Admin-DB aus in die ApFloraDb importiert und anschliessend in zugeordnet werden.
+Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von der Access-Admin-DB aus in der ApFloraDb bereitgestellt werden.
 
 ### Datenstruktur
 
