@@ -17,4 +17,4 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wur
 
 ### Rückmeldungen sind erwünscht
 
-Bitte meldet mir alle Fehler, Ideen und Verbesserungsvorschläge per [mail](mailto: alex@barbalex.ch).
+Bitte [meldet mir](mailto: alex@barbalex.ch) alle Fehler, Ideen und Verbesserungsvorschläge.
