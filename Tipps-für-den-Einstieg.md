@@ -5,7 +5,7 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wur
 
 * Die Anwendung ist [hier](www.apflora.barbalex.ch)
 * Ihr braucht ein Login. Das wird von Topos vergeben, z.B. von [Charlotte](mailto: salzmann@toposmm.ch)
-* Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt.<br>
+* Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt.
 > Diesen Begriff (in der Anwendung z.T. als "Programm" abgekürzt) habe ich gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. Der an sich passende Begriff "Aktionsplan" wird für die paar Dutzend besonders geförderter Arten verwendet
 * Die Menubefehle erscheinen, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt. Mit dem Finger: lange drücken oder doppelt tippen
 * Ein Teil der Objekte können verschoben werden: Teilpopulationen, Massnahmen, Feldkontrollen, Freiwilligen-Kontrollen und Beobachtungen. Das geht auch mit drag and drop im Strukturbaum (Nachtrag vom 19.11.2012: Drag and drop ist zur Zeit abgestellt, weil im verwendeten externen Modul ein Fehler steckt, der das Speichern verhindern konnte)
