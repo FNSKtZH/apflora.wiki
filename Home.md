@@ -1,6 +1,6 @@
-Willkommen beim Wiki für AP Flora Web.
+Willkommen beim Wiki für ApFloraDb.
 
-* [Konzeptionelle Übersicht über die ApFloraDb](https://github.com/barbalex/apflora/blob/master/README.md)
+* [Konzeptionelle Übersicht](https://github.com/barbalex/apflora/blob/master/README.md)
 * [Tipps für den Einstieg](https://github.com/barbalex/apflora/wiki/Tipps-f%C3%BCr-den-Einstieg)
 * [Beobachtungen einer Teilpopulation zuordnen](https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen)
 * [Daten direkt im Feld erfassen](https://github.com/barbalex/apflora/wiki/Daten-direkt-im-Feld-erfassen)
