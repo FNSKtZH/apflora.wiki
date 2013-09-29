@@ -2,8 +2,7 @@
 Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wurde AP Flora Web entwickelt. Firefox und Safari auf Mac OsX scheinen zu funktionieren. Überraschenderweise funktioniert die ApFloraDb auf dem Internet Explorer nicht einmal in der Version 10.
 
 ### Was müsst ihr wissen, um Arbeiten zu können?
-
-* Die Anwendung ist [hier](www.apflora.barbalex.ch) 
+* Die Anwendung ist [hier](www.apflora.barbalex.ch)
 * Ihr braucht ein Login. Das wird von Topos vergeben, z.B. von [Charlotte](mailto: salzmann@toposmm.ch)
 * Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt.
 
