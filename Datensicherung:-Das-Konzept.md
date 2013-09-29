@@ -1,6 +1,6 @@
 Täglich nach Mitternacht werden automatisch zwei Sicherungen erstellt:
-* Eine mit [Akeeba Backup](https://www.akeebabackup.com/)
-* Eine mit [mysqldumper](http://www.mysqldumper.de/)
+* eine mit [Akeeba Backup](https://www.akeebabackup.com/)
+* eine mit [mysqldumper](http://www.mysqldumper.de/)
 
 Von beiden Sicherungen wird eine Kopie auf dem Webserver behalten, wobei die jeweils viertletzte gelöscht wird. Eine zweite Kopie wird in eine Dropbox übermittelt. Die Sicherungen in der Dropbox kopiert Alex auf seinen Heimserver, der mehrfach gesichert wird (u.a. auf Amazon).
 
