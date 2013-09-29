@@ -10,3 +10,5 @@ Willkommen beim Wiki für AP Flora Web.
 * [Daten wiederherstellen](https://github.com/barbalex/apflora/wiki/Daten-wiederherstellen)
 * [Entwicklungsumgebung einrichten](https://github.com/barbalex/apflora/wiki/Entwicklungsumgebung-einrichten)
 * [Anwendung auf einem Server bereitstellen](https://github.com/barbalex/apflora/wiki/Anwendung-auf-einem-Server-bereitstellen)
+
+Anregungen und Wünsche bitte [Alex](mailto:alex@barbalex.ch) mitteilen.
