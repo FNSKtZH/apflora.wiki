@@ -5,4 +5,4 @@ Folgende Informationen der ArtenDb werden in ApFloraDb benutzt:
 * Artwert (in ArtenDb: Datensammlung "ZH Artwert (1995)", Feld "Artwert")
 * KefArt (in ArtenDb: Datensammlung "ZH KEF", Feld "Art ist KEF-Kontrollindikator")
 * KefKontrolljahr (in ArtenDb: Datensammlung "ZH KEF", Feld "Erstes Kontrolljahr")
-* FnsJahresart (in ArtenDb: Datensammlung "ZH KEF", Feld "Erstes Kontrolljahr")
+* FnsJahresart (in ArtenDb: Datensammlung "ZH KEF", Feld "oops, das Feld fehlt noch!")
