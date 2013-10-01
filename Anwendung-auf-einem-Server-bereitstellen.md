@@ -4,5 +4,5 @@
  - Datenbank [nach dieser Anleitung](https://github.com/barbalex/apflora/wiki/Daten-wiederherstellen) erstellen, inkl. Views<br>
 Dazu ein bestehendes sql-Dumpfile benutzten oder eines [nach dieser Anleitung](https://github.com/barbalex/apflora/wiki/Selber-Daten-sichern) erstellen. [Hier](https://github.com/barbalex/apflora/raw/master/etc/alexande_apflora.sql.zip) eines mit der reinen Struktur
  - Triggers aus "[sql\Triggers.sql](https://github.com/barbalex/apflora/blob/master/sql/Triggers.sql)" einrichten
- - Beobachtungen bereitstellen
  - In einem Rutsch alle Views herstellen: Dazu kopiere ich ca. 1200 Zeilen SQL aus [dieser Datei](https://github.com/barbalex/apflora/blob/master/sql/ViewsGenerieren.sql) in der Datenbank "alexande_apflora_views" in das sql-Fenster von phpMyAdmin und lasse sie ausführen. Entscheidend ist, dass die SQL-Abfragen fehlerfrei sind. Und vor allem: Da einige sich auf andere beziehen, müssen sie in der richtigen Reihenfolge ausgeführt werden. Das ist der Grund, warum die Wiederherstellung, so wie sie mysqldumper durchführt, scheitert, wenn alle Tabellen, d.h. auch die Views gewählt werden. Denn mysqldumper weiss nicht, welcher view in welcher Reihenfolge ausgeführt werden muss
+ - Beobachtungen bereitstellen
