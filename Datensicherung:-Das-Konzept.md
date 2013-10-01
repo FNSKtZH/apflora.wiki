@@ -1,4 +1,4 @@
-Täglich nach Mitternacht werden automatisch zwei Sicherungen erstellt:
+Täglich nach Mitternacht werden automatisch zwei Sicherungen der Datenbank alexande_apflora erstellt:
 * eine mit [Akeeba Backup](https://www.akeebabackup.com/)
 * eine mit [mysqldumper](http://www.mysqldumper.de/)
 
