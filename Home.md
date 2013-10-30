@@ -8,6 +8,7 @@ Willkommen beim Wiki für ApFloraDb.
 * [Datensicherung: Das Konzept](https://github.com/barbalex/apflora/wiki/Datensicherung:-Das-Konzept)
 * [Selber Daten sichern](https://github.com/barbalex/apflora/wiki/Selber-Daten-sichern)
 * [Daten wiederherstellen](https://github.com/barbalex/apflora/wiki/Daten-wiederherstellen)
+* [ODBC-Zugriff ermöglichen](https://github.com/FNSKtZH/apflora/wiki/ODBC-Zugriff-erm%C3%B6glichen)
 * [Entwicklungsumgebung einrichten](https://github.com/barbalex/apflora/wiki/Entwicklungsumgebung-einrichten)
 * [Anwendung auf einem Server bereitstellen](https://github.com/barbalex/apflora/wiki/Anwendung-auf-einem-Server-bereitstellen)
 
