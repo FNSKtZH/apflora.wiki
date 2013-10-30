@@ -4,7 +4,7 @@ Voraussetzung: [MySQL-ODBC-Treiber](http://dev.mysql.com/downloads/connector/odb
 
 Neue System-DSN einrichten. Auf Windows 8 geht das so:
 
-1 "Systemsteuerung" öffnen
+1. "Systemsteuerung" öffnen
 1 "Verwaltung" öffnen
 1 "ODBC-Datenquellen (32-bit)" öffnen
 1 "Hinzufügen"
@@ -13,7 +13,7 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1 Description: egal
 1 TCP/PI Server: apflora.ch
 1 User: alexande
-1 Password: [das erhält ihr von mir]
+1 Password: erhält ihr von [Alex](mailto:alex@barbalex.ch)
 1 Jetzt "test" klicken
 1 Wenn's klappt: "alexande_apflora" wählen (oder "alexande_apflora_views" um einen view zu holen)
 1 "OK" wählen
