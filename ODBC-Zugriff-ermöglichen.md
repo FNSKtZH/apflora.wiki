@@ -6,17 +6,16 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1 "Systemsteuerung" öffnen
 1 "Verwaltung" öffnen
 1 "ODBC-Datenquellen (32-bit)" öffnen
-
-1. "Hinzufügen"
-1. "MySQL ODBC 5.2 Unicode Driver" wählen
-1. Data Source Name: egal. z.B. "apflora.ch"
-1. Description: egal
-1. TCP/PI Server: apflora.ch
-1. User: alexande
-1. Password: [das erhält ihr von mir]
-1. Jetzt "test" klicken
-1. Wenn's klappt: "alexande_apflora" wählen (oder "alexande_apflora_views" um einen view zu holen)
-1. "OK" wählen
+1 "Hinzufügen"
+1 "MySQL ODBC 5.2 Unicode Driver" wählen
+1 Data Source Name: egal. z.B. "apflora.ch"
+1 Description: egal
+1 TCP/PI Server: apflora.ch
+1 User: alexande
+1 Password: [das erhält ihr von mir]
+1 Jetzt "test" klicken
+1 Wenn's klappt: "alexande_apflora" wählen (oder "alexande_apflora_views" um einen view zu holen)
+1 "OK" wählen
 Das Vorgehen kann in Windows XP oder Windows 7 geringfügig abweichen.
 
 Im Anhang habe ich eine [Datei-DSN](). Die vorhandene Datei-DSN kannst man benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden. Dann muss man nur noch das Passwort selber eingeben, der Rest steht in der Datei.
