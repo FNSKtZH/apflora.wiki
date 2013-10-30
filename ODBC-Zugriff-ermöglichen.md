@@ -17,6 +17,7 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1 Jetzt "test" klicken
 1 Wenn's klappt: "alexande_apflora" wählen (oder "alexande_apflora_views" um einen view zu holen)
 1 "OK" wählen
+
 Das Vorgehen kann in Windows XP oder Windows 7 geringfügig abweichen.
 
 Im Anhang habe ich eine [Datei-DSN](). Die vorhandene Datei-DSN kannst man benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden. Dann muss man nur noch das Passwort selber eingeben, der Rest steht in der Datei.
