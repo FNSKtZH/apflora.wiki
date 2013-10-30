@@ -3,6 +3,7 @@ Wer von Microsoft Access oder einem GIS aus auf die MySQL-Daten greifen will, br
 Voraussetzung: [MySQL-ODBC-Treiber](http://dev.mysql.com/downloads/connector/odbc/) installieren. Für Access wird die 32bit-Version benötigt.
 
 Neue System-DSN einrichten. Auf Windows 8 geht das so:
+
 1 "Systemsteuerung" öffnen
 1 "Verwaltung" öffnen
 1 "ODBC-Datenquellen (32-bit)" öffnen
