@@ -1,4 +1,6 @@
-Voraussetzung: [MySQL-ODBC-Treiber](http://dev.mysql.com/get/Downloads/Connector-ODBC/5.2/mysql-connector-odbc-5.2.6-win32.msi/from/http://cdn.mysql.com/) installieren.
+Wer von Microsoft Access oder einem GIS aus auf die MySQL-Daten greifen will, braucht eine ODBC-Verbindung.
+
+Voraussetzung: [MySQL-ODBC-Treiber](http://dev.mysql.com/downloads/connector/odbc/) installieren. Für Access wird die 32bit-Version benötigt.
 
 Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1. "Systemsteuerung" öffnen
@@ -14,6 +16,6 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1. Jetzt "test" klicken
 1. Wenn's klappt: "alexande_apflora" wählen (oder "alexande_apflora_views" um einen view zu holen)
 1. "OK" wählen
-Kann sein, dass das Vorgehen in Windows XP oder Windows 7 geringfügig abweicht.
+Das Vorgehen kann in Windows XP oder Windows 7 geringfügig abweichen.
 
 Im Anhang habe ich eine [Datei-DSN](). Die vorhandene Datei-DSN kannst man benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden. Dann muss man nur noch das Passwort selber eingeben, der Rest steht in der Datei.
