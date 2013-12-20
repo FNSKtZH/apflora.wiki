@@ -20,4 +20,4 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 
 Das Vorgehen kann in Windows XP oder Windows 7 geringfügig abweichen.
 
-[Hier](https://raw.github.com/FNSKtZH/apflora/master/Access/apflora.dsn) ist eine Datei-DSN. Die kann man benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden. Dann muss man nur noch das Passwort selber eingeben, der Rest steht in der Datei.
+[Hier](https://raw.github.com/FNSKtZH/apflora/master/Access/apflora.dsn) ist eine Datei-DSN. Die kann man benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden (obige Schritte 6 bis 9). Dann muss man nur noch das Passwort selber eingeben, der Rest steht in der Datei.
