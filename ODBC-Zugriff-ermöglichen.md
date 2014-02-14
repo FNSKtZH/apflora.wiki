@@ -7,6 +7,7 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 1. "Systemsteuerung" öffnen
 1. "Verwaltung" öffnen
 1. "ODBC-Datenquellen (32-bit)" öffnen
+1. Register "Benutzer-DSN" wählen
 1. "Hinzufügen"
 1. "MySQL ODBC 5.2 Unicode Driver" wählen
 1. Data Source Name: egal. z.B. "apflora.ch"
