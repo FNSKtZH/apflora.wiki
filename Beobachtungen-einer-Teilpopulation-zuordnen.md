@@ -5,11 +5,11 @@ Verworfen werden Beobachtungen in der Regel, wenn:
 - die Artbestimmung (zu) unsicher ist
 
 ## Inhalt ##
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#sowirdsgemacht">So wird's gemacht</a>
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#vfb">Verfügbare Beobachtungen</a>
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#datenstruktur">Datenstruktur</a>
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-aus-evab-bereitstellen">Neuere Beobachtungen aus EvAB bereitstellen</a>
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-der-info-flora-bereitstellen">Neuere Beobachtungen der Info Flora bereitstellen</a>
+* <a href="#sowirdsgemacht">So wird's gemacht</a>
+* <a href="#vfb">Verfügbare Beobachtungen</a>
+* <a href="#datenstruktur">Datenstruktur</a>
+* <a href="#neuere-beobachtungen-aus-evab-bereitstellen">Neuere Beobachtungen aus EvAB bereitstellen</a>
+* <a href="#neuere-beobachtungen-der-info-flora-bereitstellen">Neuere Beobachtungen der Info Flora bereitstellen</a>
 
 <a name="sowirdsgemacht"></a>
 ### So wird's gemacht:
@@ -34,6 +34,7 @@ oder auf dem Luftbild:
 
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
 
+<a name="datenstruktur"></a>
 ### Datenstruktur
 
 **Original-Beobachtungen nach Herkunft separat gespeichert**
@@ -83,10 +84,12 @@ Zweck:
 * Klare Trennung der Daten nach Zuständigkeit
 * Kleinere, einfachere und schnellere Datensicherung bzw. -wiederherstellung, da die Beobachtungen nicht mit gesichert werden müssen (da es sich um hunderttausende Datensätze handelt, würde das die Sicherungsdateien massiv aufblähen)
 
+<a name="neuere-beobachtungen-aus-evab-bereitstellen"></a>
 ### Neuere Beobachtungen aus EvAB bereitstellen
 
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können mit [dieser Access-Anwendung](https://github.com/FNSKtZH/apflora/raw/master/Access/beob_aus_evab.accdb) in der ApFloraDb bereitgestellt werden.
 
+<a name="neuere-beobachtungen-der-info-flora-bereitstellen"></a>
 ### Neuere Beobachtungen der Info Flora bereitstellen
 
 geht so:
