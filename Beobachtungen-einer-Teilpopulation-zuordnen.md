@@ -8,7 +8,8 @@ Verworfen werden Beobachtungen in der Regel, wenn:
 * <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#so-wirds-gemacht">So wird's gemacht</a>
 * <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#verfügbare-beobachtungen">Verfügbare Beobachtungen</a>
 * <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#datenstruktur">Datenstruktur</a>
-* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-bereitstellen">Neuere Beobachtungen bereitstellen</a>
+* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-aus-evab-bereitstellen">Neuere Beobachtungen aus EvAB bereitstellen</a>
+* <a href="https://github.com/barbalex/apflora/wiki/Beobachtungen-einer-Teilpopulation-zuordnen#neuere-beobachtungen-der-info-flora-bereitstellen">Neuere Beobachtungen der Info Flora bereitstellen</a>
 
 ### So wird's gemacht:
 Im Formular:
@@ -29,8 +30,6 @@ oder auf dem Luftbild:
 
 ### Verfügbare Beobachtungen
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
-
-Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von der Access-Admin-DB aus in der ApFloraDb bereitgestellt werden.
 
 ### Datenstruktur
 
@@ -81,7 +80,11 @@ Zweck:
 * Klare Trennung der Daten nach Zuständigkeit
 * Kleinere, einfachere und schnellere Datensicherung bzw. -wiederherstellung, da die Beobachtungen nicht mit gesichert werden müssen (da es sich um hunderttausende Datensätze handelt, würde das die Sicherungsdateien massiv aufblähen)
 
-### Neuere Beobachtungen bereitstellen
+### Neuere Beobachtungen aus EvAB bereitstellen
+
+Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können von der Access-Admin-DB aus in der ApFloraDb bereitgestellt werden.
+
+### Neuere Beobachtungen der Info Flora bereitstellen
 
 geht so:
 
