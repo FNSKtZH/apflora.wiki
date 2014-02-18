@@ -29,6 +29,7 @@ oder auf dem Luftbild:
 1. Luftbild mit Teilpopulationen und nicht beurteilten Beobachtungen öffnen (im Strukturbaum mit der rechten Maustaste auf "nicht beurteilte Beobachtungen" klicken)
 2. Beobachtungen mit der Maus auf Teilpopulationen ziehen
 
+<a name="verfügbare-beobachtungen"></a>
 ### Verfügbare Beobachtungen
 
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
