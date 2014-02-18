@@ -29,6 +29,7 @@ oder auf dem Luftbild:
 2. Beobachtungen mit der Maus auf Teilpopulationen ziehen
 
 ### Verfügbare Beobachtungen
+
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
 
 ### Datenstruktur
