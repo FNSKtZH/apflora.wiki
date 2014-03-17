@@ -33,10 +33,10 @@ mysql neu starten
 
 in php-MyAdmin:
 
+1. Neuen Benutzer alexande mit Passwort gemäss .php-Dateien erstellen. Unter "Anmelde-informationen ändern" auf Host "localhost" mit dem Passwort Zugriff gewähren
 1. Drei Datenbanken erstellen (alexande_apflora, alexande_apflora_views, alexande_beob)
 1. Daten importieren
 1. Inhalt von sql/views_erstellen.sql in alexande_apflora_views laufen lassen, um die Views zu erstellen
-1. Neuen Benutzer alexande mit Passwort gemäss .php-Dateien erstellen. Unter "Anmelde-informationen ändern" auf Host "localhost" mit dem Passwort Zugriff gewähren
 
 ## 3. Anwendung lokal installieren
 1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
