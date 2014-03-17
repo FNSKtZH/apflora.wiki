@@ -1,11 +1,9 @@
-Lokale Entwicklungsumbegung einrichten
-
-### XAMPP installieren
+### 1. XAMPP installieren
 1. [XAMPP downloaden](http://www.apachefriends.org)
 1. Einen Ordner mit Schreibrechten wählen, z.b. <benutzername>/programme/xampp
 1. Login erstellen
 
-### Datenbank erstellen
+### 2. Datenbank erstellen
 
 sql-Exporte der zwei Datenbanken mit echten Daten erstellen (alexande_apflora, alexande_beob) (beob komprimieren)
 
@@ -40,11 +38,7 @@ in php-MyAdmin:
 1. Inhalt von sql/views_erstellen.sql in alexande_apflora_views laufen lassen, um die Views zu erstellen
 1. Neuen Benutzer alexande mit Passwort gemäss .php-Dateien erstellen. Unter "Anmelde-informationen ändern" auf Host "localhost" mit dem Passwort Zugriff gewähren
 
-### Anwendung lokal installieren
-[Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
-
-### Site uploaden
-nach: XAMPP\htdocs\apflora
-
-### Site laden
-localhost/apflora
+### 3. Anwendung lokal installieren
+1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
+2. Site uploaden nach: XAMPP\htdocs\apflora
+3. Site laden: localhost/apflora
