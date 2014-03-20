@@ -37,7 +37,7 @@ Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infofl
 <a name="datenstruktur"></a>
 ### 3. Datenstruktur
 
-**Original-Beobachtungen nach Herkunft separat gespeichert**
+**3.1 Original-Beobachtungen nach Herkunft separat gespeichert**
 
 Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") werden getrennt gespeichert.
 EvAB-Beobachtungen in der Struktur, in der sie von EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (Abfrage "vExportZDSF"). Die Daten von Info Spezies in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. 
@@ -47,7 +47,7 @@ Zweck:
 * Es ist rasch ersichtlich, wenn an der Datenstruktur etwas geändert hat
 * Bei Bedarf können zusätzlich auch Beobachtungen aus einer einzelnen EvAB-DB angefügt werden
 
-**Beobachtungen werden "bereitgestellt"**
+**3.2 Beobachtungen werden "bereitgestellt"**
 
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in der Tabelle "tblBeobBereitgestellt" vereinigt. Benötigte Felder:
 * NO_NOTE (indiziert)
@@ -64,7 +64,7 @@ Zweck:
 
 Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird dann direkt auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen.
 
-**Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** und zwar in der Tabelle "tblBeobZuordnung".
+**3.3 Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** und zwar in der Tabelle "tblBeobZuordnung".
 
 Zweck: 
 * Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
@@ -76,7 +76,7 @@ Struktur von tblBeobZuordnung:
 * BeobBemerkungen: Bemerkungen zur Zuordnung
 * MutWer, MutWann: Dokumentiert die letzte Änderung
 
-**Nicht bearbeitete Originaldaten liegen in separater Datenbank**
+**3.4 Nicht bearbeitete Originaldaten liegen in separater Datenbank**
 
 Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") sowie die bereitgestellten Daten ("tblBeobBereitgestellt") liegen in der Datenbank "alexande_beob". Alle Daten von AP Flora selbst liegen in der Datenbank "alexande_apflora".
 
