@@ -5,14 +5,14 @@ Verworfen werden Beobachtungen in der Regel, wenn:
 - die Artbestimmung (zu) unsicher ist
 
 ## Inhalt ##
-* <a href="#sowirdsgemacht">So wird's gemacht</a>
-* <a href="#vfb">Verfügbare Beobachtungen</a>
-* <a href="#datenstruktur">Datenstruktur</a>
-* <a href="#neuere-beobachtungen-aus-evab-bereitstellen">Neuere Beobachtungen aus EvAB bereitstellen</a>
-* <a href="#neuere-beobachtungen-der-info-flora-bereitstellen">Neuere Beobachtungen der Info Flora bereitstellen</a>
+* <a href="#sowirdsgemacht">1. So wird's gemacht</a>
+* <a href="#vfb">2. Verfügbare Beobachtungen</a>
+* <a href="#datenstruktur">3. Datenstruktur</a>
+* <a href="#neuere-beobachtungen-aus-evab-bereitstellen">4. Neuere Beobachtungen aus EvAB bereitstellen</a>
+* <a href="#neuere-beobachtungen-der-info-flora-bereitstellen">5. Neuere Beobachtungen der Info Flora bereitstellen</a>
 
 <a name="sowirdsgemacht"></a>
-### So wird's gemacht:
+### 1. So wird's gemacht:
 Im Formular:
 
 1. Artförderprogramm wählen
@@ -30,12 +30,12 @@ oder auf dem Luftbild:
 2. Beobachtungen mit der Maus auf Teilpopulationen ziehen
 
 <a name="vfb"></a>
-### Verfügbare Beobachtungen
+### 2. Verfügbare Beobachtungen
 
 Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
 
 <a name="datenstruktur"></a>
-### Datenstruktur
+### 3. Datenstruktur
 
 **Original-Beobachtungen nach Herkunft separat gespeichert**
 
@@ -85,12 +85,12 @@ Zweck:
 * Kleinere, einfachere und schnellere Datensicherung bzw. -wiederherstellung, da die Beobachtungen nicht mit gesichert werden müssen (da es sich um hunderttausende Datensätze handelt, würde das die Sicherungsdateien massiv aufblähen)
 
 <a name="neuere-beobachtungen-aus-evab-bereitstellen"></a>
-### Neuere Beobachtungen aus EvAB bereitstellen
+### 4. Neuere Beobachtungen aus EvAB bereitstellen
 
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können mit [dieser Access-Anwendung](https://github.com/FNSKtZH/apflora/raw/master/Access/beob_aus_evab.accdb) in der ApFloraDb bereitgestellt werden.
 
 <a name="neuere-beobachtungen-der-info-flora-bereitstellen"></a>
-### Neuere Beobachtungen der Info Flora bereitstellen
+### 5. Neuere Beobachtungen der Info Flora bereitstellen
 
 geht so:
 
