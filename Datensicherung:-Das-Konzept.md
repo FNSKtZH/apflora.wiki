@@ -1,4 +1,4 @@
-Täglich nach Mitternacht wird von der Datenbank alexande_apflora ein Dumpfile erstellt und an eine Dropbox übermittelt. Die Sicherungen in der Dropbox kopiert Alex auf seinen Heimserver, der mehrfach gesichert wird (u.a. auf Amazon).
+Täglich nach Mitternacht wird von der Datenbank alexande_apflora ein Dumpfile erstellt und an eine Dropbox übermittelt. Die Sicherungen in der Dropbox kopiert Alex auf seinen Heimserver, der mehrfach gesichert wird.
 
 Zusätzlich wird alle paar Tage eine Sicherung des Virtuellen Servers auf www.digitalocean.com gespeichert.
 
