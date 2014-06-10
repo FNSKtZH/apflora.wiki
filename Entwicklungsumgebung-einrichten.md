@@ -45,24 +45,24 @@ in php-MyAdmin:
 
 ## 4. gulp einrichten
 
-global installieren (wenn noch nicht vorhanden):
+Gulp global installieren (wenn noch nicht vorhanden):
 ```
 npm install gulp -g
 ```
 
-in den Projektordner wechseln:
+In den Projektordner wechseln:
 ```
 cd apflora
 ```
 
-benötigte plugins installieren:
+Benötigte plugins installieren:
 ```
 npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notify gulp-rename gulp-sftp --save-dev
 ```
 
-## Während der Entwicklung
+## 5. Während der Entwicklung
 
-in den Projektordner wechseln:
+In den Projektordner wechseln:
 ```
 cd apflora
 ```
