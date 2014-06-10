@@ -45,7 +45,7 @@ in php-MyAdmin:
 
 ## 4. gulp einrichten
 
-Gulp global installieren (wenn noch nicht vorhanden):
+[Gulp](http://gulpjs.com) global installieren (wenn noch nicht vorhanden):
 ```
 npm install gulp -g
 ```
