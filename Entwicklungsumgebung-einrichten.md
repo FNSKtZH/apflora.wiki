@@ -69,7 +69,7 @@ In den Projektordner wechseln:
 cd apflora
 ```
 
-.css- und .js-files concatenaten und minimfien:
+.css- und .js-files concatenaten und minifien:
 ```
 gulp
 ```
