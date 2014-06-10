@@ -42,3 +42,33 @@ in php-MyAdmin:
 1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
 2. Site uploaden nach: XAMPP\htdocs\apflora
 3. Site laden: localhost/apflora
+
+## 4. gulp einrichten
+
+global installieren (wenn noch nicht vorhanden):
+```
+npm install gulp -g
+```
+
+in den Projektordner wechseln:
+```
+cd apflora
+```
+
+benötigte plugins installieren:
+```
+npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notify gulp-rename gulp-sftp --save-dev
+```
+
+## Während der Entwicklung
+
+.css- und .js-files concatenaten und minimfien:
+```
+gulp
+```
+
+.css- und .js-files nach apflora.ch ftp-en:
+```
+gulp sftp
+```
+Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält
