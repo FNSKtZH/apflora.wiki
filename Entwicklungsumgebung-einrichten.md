@@ -76,4 +76,4 @@ gulp
 ```
 gulp sftp
 ```
-Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält.
+Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält. Sie liegt aus Sicherheitsgründen nicht auf GitHub > [Alex](mailto:alex@gabriel-software.ch) fragen.
