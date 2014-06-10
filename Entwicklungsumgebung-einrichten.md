@@ -50,6 +50,8 @@ in php-MyAdmin:
 npm install gulp -g
 ```
 
+Windows-Benutzer müssen auch [Growl](http://www.growlforwindows.com/gfw/default.aspx) installieren.
+
 In den Projektordner wechseln:
 ```
 cd apflora
