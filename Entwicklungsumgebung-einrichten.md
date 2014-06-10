@@ -62,6 +62,11 @@ npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notif
 
 ## Während der Entwicklung
 
+in den Projektordner wechseln:
+```
+cd apflora
+```
+
 .css- und .js-files concatenaten und minimfien:
 ```
 gulp
@@ -71,4 +76,4 @@ gulp
 ```
 gulp sftp
 ```
-Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält
+Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält.
