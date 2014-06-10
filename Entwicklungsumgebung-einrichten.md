@@ -50,8 +50,6 @@ in php-MyAdmin:
 npm install gulp -g
 ```
 
-Windows-Benutzer müssen auch [Growl](http://www.growlforwindows.com/gfw/default.aspx) installieren.
-
 In den Projektordner wechseln:
 ```
 cd apflora
@@ -61,6 +59,8 @@ Benötigte plugins installieren:
 ```
 npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notify gulp-rename gulp-sftp --save-dev
 ```
+
+Windows-Benutzer müssen auch [Growl](http://www.growlforwindows.com/gfw/default.aspx) installieren, damit gulp-notify's Meldungen funktionieren.
 
 ## 5. Während der Entwicklung
 
