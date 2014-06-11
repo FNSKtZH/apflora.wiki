@@ -13,11 +13,13 @@ in \xampp\php\php.ini:
 
 ```
 post_max_size = 50M
-max_execution_time = 300
-max_input_time = 600
+max_execution_time = 300 (3000?)
+max_input_time = 600 (6000?)
 upload_max_filesize = 49M
 ```
 danach apache neu starten
+
+(nächstes mal die Werte in Klammern versuchen, weil der Vorgang extrem lange dauert und immer wieder neu initiiert werden muss)
 
 ### Tabellennamen mit Grossbuchstaben ermöglichen:
 
