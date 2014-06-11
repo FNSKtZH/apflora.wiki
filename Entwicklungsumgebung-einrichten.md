@@ -12,10 +12,10 @@ sql-Exporte der zwei Datenbanken mit echten Daten erstellen (alexande_apflora, a
 in \xampp\php\php.ini:
 
 ```
-post_max_size = 50M
-max_execution_time = 300 (3000?)
-max_input_time = 600 (6000?)
-upload_max_filesize = 49M
+post_max_size = 70M
+max_execution_time = 6000
+max_input_time = 7000
+upload_max_filesize = 69M
 ```
 danach apache neu starten
 
