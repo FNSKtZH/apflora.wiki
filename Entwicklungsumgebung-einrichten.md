@@ -1,6 +1,6 @@
 ## 1. XAMPP installieren
 1. [XAMPP downloaden](http://www.apachefriends.org)
-1. Einen Ordner mit Schreibrechten wählen, z.b. <benutzername>/programme/xampp
+1. Einen Ordner mit Schreibrechten wählen, z.b. `<benutzername>/programme/xampp`
 1. Login erstellen
 
 ## 2. Datenbank erstellen
