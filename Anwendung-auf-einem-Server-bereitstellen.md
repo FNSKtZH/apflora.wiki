@@ -5,3 +5,10 @@
 Dazu ein bestehendes sql-Dumpfile benutzten oder eines [nach dieser Anleitung](https://github.com/barbalex/FNSKtZH/wiki/Selber-Daten-sichern) erstellen. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) eines mit der reinen Struktur
  - Die Datenbank mit den Views erstellen (dumpfile von alexande_apflora_views)
  - Beobachtungen bereitstellen (dumpfile von alexande_beob)
+1. Apache konfigurieren
+In httpd.conf wir Standard-User und -passwort wie nachfolgend ergänzt. Die .php-Dateien holen sich User und Passwort von hier. So müssen User und Passwort nicht in den Dateien (öffentlich sichtbar) gespeichert werden. httpd.conf ist sicher.
+ ```
+# Standard-Login für apflora
+SetEnv MYSQL_USER "mein_username"
+SetEnv MYSQL_PASSWORD "xyz_mein_sicheres_passwort"
+ ```
