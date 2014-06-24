@@ -8,9 +8,11 @@ Dazu ein bestehendes sql-Dumpfile benutzten oder eines [nach dieser Anleitung](h
 1. Apache konfigurieren
 
 In httpd.conf Standard-User und -passwort wie nachfolgend ergänzen:
+
  ```
 # Standard-Login für apflora
 SetEnv MYSQL_USER "mein_username"
 SetEnv MYSQL_PASSWORD "xyz_mein_sicheres_passwort"
  ```
+ 
 Die .php-Dateien holen sich User und Passwort von hier. So müssen User und Passwort nicht in den Dateien (öffentlich sichtbar) gespeichert werden. httpd.conf ist sicher.
