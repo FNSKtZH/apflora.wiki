@@ -24,6 +24,17 @@ SetEnv MYSQL_USER "mein_username"
 SetEnv MYSQL_PASSWORD "xyz_mein_sicheres_passwort"
  ```
  
+Dann apache neu starten:
+
+```
+sudo service apache2 restart
+```
+ 
 Die .php-Dateien holen sich User und Passwort von hier. So müssen User und Passwort nicht in den Dateien (öffentlich sichtbar) gespeichert werden. httpd.conf ist sicher.
 
 Pfad für httpd.conf in zpanel: `/etc/zpanel/configs/apache/httpd.conf`
+
+Also:
+```
+nano /etc/zpanel/configs/apache/httpd.conf
+```
