@@ -71,12 +71,17 @@ In den Projektordner wechseln:
 cd apflora
 ```
 
-.css- und .js-files concatenaten und minifien:
+Task 'watch' starten: Bei jeder Änderung einer Datei werden .css- und .js-files concatenated (ohne zu minifien) und nach '../programme/xampp/htdocs/apflora' kopiert:
 ```
 gulp
 ```
 
-.css- und .js-files nach apflora.ch ftp-en:
+Vor dem Upload files minifien:
+```
+gulp prod
+```
+
+...dann index.html, src, style und php-files nach apflora.ch sftp-en:
 ```
 gulp sftp
 ```
