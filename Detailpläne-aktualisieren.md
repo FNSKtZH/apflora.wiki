@@ -16,4 +16,4 @@ Wenn sie nicht ändern, ersetzt man die bestehende Datei so:
 3. diese Datei per ftp nach http://apflora.ch/geojson beamen
 4. apflora.ch neu laden
 
-Für die Schritte 1 und 2 kann man [QGis](http://www.qgis.org/) verwenden.
+Für die Schritte 1 und 2 kann man z.B. [QGis](http://www.qgis.org/) verwenden.
