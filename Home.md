@@ -9,5 +9,6 @@ Willkommen beim Wiki für ApFloraDb.
 * [ODBC-Zugriff ermöglichen](https://github.com/FNSKtZH/apflora/wiki/ODBC-Zugriff-erm%C3%B6glichen)
 * [Entwicklungsumgebung einrichten](https://github.com/barbalex/apflora/wiki/Entwicklungsumgebung-einrichten)
 * [Anwendung auf einem Server bereitstellen](https://github.com/barbalex/apflora/wiki/Anwendung-auf-einem-Server-bereitstellen)
+* [Schnittstelle zu arteigenschaften.ch](https://github.com/FNSKtZH/apflora/wiki/Schnittstelle-zur-ArtenDb)
 
 Anregungen und Wünsche bitte [Alex](mailto:alex@barbalex.ch) mitteilen.
