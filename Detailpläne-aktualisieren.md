@@ -5,7 +5,7 @@ Momentan enthalten die Detailpläne folgende Felder:
 * Bemerkunge
 * Bemerkung_1
 
-Falls diese Felder ändern, muss die Programmierung angepasst werden (window.apf.olmap.zeigeFeatureInfo).
+Falls diese Felder ändern, muss die Programmierung geringfügig angepasst werden (window.apf.olmap.zeigeFeatureInfo).
 
 Wenn sie nicht ändern, ersetzt man die bestehende Datei so:
 
