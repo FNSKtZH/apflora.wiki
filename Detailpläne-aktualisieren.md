@@ -1,0 +1,17 @@
+Momentan enthalten die Detailpläne folgende Felder:
+
+* OBJEKTID
+* Fläche (aus: SHAPE_Area)
+* Bemerkunge
+* Bemerkung_1
+
+Falls diese Felder ändern, muss die Programmierung angepasst werden (window.apf.olmap.zeigeFeatureInfo).
+
+Wenn sie nicht ändern, ersetzt man die bestehende Datei so:
+
+1. Zusätzliche Spalte einfügen, welche den Layer identifiziert:
+  * Spaltenname: 'myTyp'
+  * Inhalt: 'Detailplan'
+2. Layer im geojson-Format exportieren als 'detailplaene.geojson'
+3. diese Datei per ftp nach http://apflora.ch/geojson beamen
+4. apflora.ch neu laden
