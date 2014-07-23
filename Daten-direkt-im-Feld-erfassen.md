@@ -26,4 +26,4 @@ AP Flora Web ist nicht für schwache Prozessoren und langsame Datenverbindungen 
 
 Wer Daten im Feld erfassen will, braucht wohl ein aktuelles Tablett mit genügend grossem Bildschirm oder ein Smartphone mit Stifteingabe und muss sich auf Gebiete mit gutem Datenempfang beschränken.
 
-Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist, ob jemand tatsächlich mit AP Flora Web im Feld arbeitet und mit welchem Erfolg.
+Ich bin Interessiert an [Rückmeldungen](mailto: alex@barbalex.ch), ob Mobilfähigkeit ein Bedürfnis ist, ob jemand tatsächlich mit apflora.ch im Feld arbeitet und mit welchem Erfolg.
