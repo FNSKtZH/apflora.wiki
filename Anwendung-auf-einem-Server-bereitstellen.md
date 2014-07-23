@@ -9,10 +9,9 @@ Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Cod
 
 ### 3. MySql konfigurieren
 
-1. Datenbank alexande_apflora [nach dieser Anleitung](https://github.com/FNSKtZH/apflora/wiki/Daten-wiederherstellen) erstellen, inkl. Views<br>
-Dazu kann ein bestehendes sql-Dumpfile benutzt werden. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) ein sql-Dumpfile mit der reinen Struktur
+1. Datenbank alexande_apflora erstellen. Dazu kann ein bestehendes sql-Dumpfile benutzt werden. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) eines mit der reinen Struktur (Achtung: kann veraltet sein)
 1. Die Datenbank mit den Views erstellen ([ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) ausführen)
-1. Beobachtungen bereitstellen (dumpfile von alexande_beob)
+1. Beobachtungen bereitstellen (dumpfile von alexande_beob verwenden)
 
 ### 4. Apache konfigurieren
 
