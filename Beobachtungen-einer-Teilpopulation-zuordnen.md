@@ -1,4 +1,4 @@
-Bei den wichtigsten Förderarten werden gemeldete Beobachtungen beurteilt. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet.
+Bei den wichtigsten Artförderprogrammen werden gemeldete Beobachtungen beurteilt. Sie werden entweder verworfen ("nicht zuzuordnen") oder einer Teilpopulation zugeordnet.
 
 Verworfen werden Beobachtungen in der Regel, wenn:
 - sie nicht (genau genug) lokalisiert werden können oder
@@ -94,7 +94,8 @@ Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/
 
 geht so:
 
-1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: "DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null"
+1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen: 
+    DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltene View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: "NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)".
 1. Es empfiehlt sich auch, die Beobachtungen aus dem Projekt der AP Flora NICHT zu importieren (bisher sind die offenbar noch nicht enthalten?)
