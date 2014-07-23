@@ -1,5 +1,5 @@
 ### Technische Voraussetzungen
-Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wird ApFloraDb entwickelt. Firefox und Safari auf Mac OsX scheinen zu funktionieren. Überraschenderweise funktioniert die ApFloraDb auf dem Internet Explorer erst ab Version 11 (kaum getestet).
+Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wird apflora.ch entwickelt. Firefox wird offenbar regelmässig produktiv benutzt. Safari auf Mac OsX scheint zu funktionieren. Überraschenderweise funktioniert apflora.ch auf dem Internet Explorer erst ab Version 11 (kaum getestet).
 
 ### Was müsst ihr wissen, um Arbeiten zu können?
 * Die Anwendung ist hier: [http://apflora.ch](http://apflora.ch)
@@ -9,6 +9,7 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wir
 * Nach erfolgreichem Login wählt ihr das Artförderprogramm, mit dem ihr arbeiten wollt.
 
     > Den Begriff "Artförderprogramm" (in der Anwendung z.T. als "Programm" abgekürzt) habe ich gewählt, weil es keine Arten sind, sondern Massnahmen, Kontrollen und Berichte für/mit/über Arten. "Aktionsplan" kennzeichnet [ein paar Dutzend besonders geförderte Arten](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/artenfoerderung/ap_fl.html)
+    
 * Die Menubefehle erscheinen, wenn ihr mit der rechten Maustaste im Strukturbaum auf ein Objekt (z.B. eine Population) klickt. Mit dem Finger: lange drücken oder doppelt tippen
 
 * Ein Teil der Objekte können innerhalb desselben Artförderprogramms verschoben werden: Teilpopulationen, Massnahmen, Feldkontrollen, Freiwilligen-Kontrollen und Beobachtungen. Das macht ihr mittels "ausschneiden"/"kopieren" und anschliessendem "einfügen" mit dem Menu
