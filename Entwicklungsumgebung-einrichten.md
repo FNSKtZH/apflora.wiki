@@ -36,7 +36,7 @@ in php-MyAdmin:
 1. Neuen Benutzer alexande mit Passwort gemäss [dieser Anleitung](https://github.com/FNSKtZH/apflora/wiki/Anwendung-auf-einem-Server-bereitstellen#4-apache-konfigurieren) erstellen. Unter "Anmelde-informationen ändern" auf Host "localhost" mit dem Passwort Zugriff gewähren
 1. Drei Datenbanken erstellen (alexande_apflora, alexande_apflora_views, alexande_beob)
 1. Daten importieren
-1. Inhalt von [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) in alexande_apflora_views laufen lassen, um die Views zu erstellen
+1. Views erstellen: [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) in alexande_apflora_views laufen lassen
 
 ## 3. Anwendung lokal installieren
 1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
