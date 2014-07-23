@@ -4,14 +4,14 @@ Die Dateien aus dem geklonten Repo (siehe [Entwicklungsumgebung einrichten](http
 
 ### 2. URL anpassen
  
-Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql).
+Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql)).
 
 
 ### 3. MySql konfigurieren
 
 1. Datenbank alexande_apflora [nach dieser Anleitung](https://github.com/FNSKtZH/apflora/wiki/Daten-wiederherstellen) erstellen, inkl. Views<br>
-Dazu ein bestehendes sql-Dumpfile benutzten oder eines [nach dieser Anleitung](https://github.com/barbalex/FNSKtZH/wiki/Selber-Daten-sichern) erstellen. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) eines mit der reinen Struktur
-1. Die Datenbank mit den Views erstellen (dumpfile von alexande_apflora_views)
+Dazu kann ein bestehendes sql-Dumpfile benutzt werden. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) ein sql-Dumpfile mit der reinen Struktur
+1. Die Datenbank mit den Views erstellen ([ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) ausführen)
 1. Beobachtungen bereitstellen (dumpfile von alexande_beob)
 
 ### 4. Apache konfigurieren
