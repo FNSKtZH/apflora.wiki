@@ -96,8 +96,13 @@ geht so:
 
 1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen:<br>
     ```DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null```
+    
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
-1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltene View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: "NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)".
+
+1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltene View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: "NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)"
+
 1. Es empfiehlt sich auch, die Beobachtungen aus dem Projekt der AP Flora NICHT zu importieren (bisher sind die offenbar noch nicht enthalten?)
+
 1. Dann werden auf dem Webserver in MySql die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) benutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
+
 1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobBereitgestellt" bereitgestellt (sql [hier](https://github.com/barbalex/apflora/blob/master/sql/Beobachtungen_aktualisieren.sql))
