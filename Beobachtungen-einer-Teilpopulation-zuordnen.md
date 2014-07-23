@@ -96,7 +96,7 @@ geht so:
 
 1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen:
 
-    DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null
+    ´DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null´
 
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltene View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: "NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)".
