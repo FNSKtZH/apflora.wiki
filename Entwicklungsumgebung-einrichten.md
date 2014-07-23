@@ -19,8 +19,6 @@ upload_max_filesize = 69M
 ```
 danach apache neu starten
 
-(nächstes mal die Werte in Klammern versuchen, weil der Vorgang extrem lange dauert und immer wieder neu initiiert werden muss)
-
 ### Tabellennamen mit Grossbuchstaben ermöglichen:
 
 in \XAMPP\mysql\bin\my.ini im Abschnitt [mysqld]:
