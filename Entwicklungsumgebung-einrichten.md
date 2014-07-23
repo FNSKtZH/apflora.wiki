@@ -41,7 +41,7 @@ in php-MyAdmin:
 ## 3. Anwendung lokal installieren
 1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
 2. Site uploaden nach: XAMPP\htdocs\apflora
-3. Site laden: http://localhost/apflora
+3. Site laden: [http://localhost/apflora](http://localhost/apflora)
 
 ## 4. gulp einrichten
 
