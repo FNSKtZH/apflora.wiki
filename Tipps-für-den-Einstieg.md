@@ -1,7 +1,7 @@
 ### Technische Voraussetzungen
 Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wird apflora.ch entwickelt. Firefox wird offenbar regelmässig produktiv benutzt. Safari auf Mac OsX scheint zu funktionieren. Überraschenderweise funktioniert apflora.ch auf dem Internet Explorer erst ab Version 11 (kaum getestet).
 
-### Was müsst ihr wissen, um Arbeiten zu können?
+### Was müsst ihr wissen, um arbeiten zu können?
 * Die Anwendung ist hier: [http://apflora.ch](http://apflora.ch)
 
 * Ihr braucht ein Login. Das wird von Topos vergeben, z.B. von [Charlotte](mailto: salzmann@toposmm.ch)
