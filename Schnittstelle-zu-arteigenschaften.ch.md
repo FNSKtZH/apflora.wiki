@@ -1,4 +1,4 @@
-Folgende Informationen der ArtenDb werden in ApFloraDb benutzt:
+Folgende Informationen von arteigenschaften.ch werden in ApFloraDb benutzt:
 * TaxonomieId (in ArtenDb: Datensammlung "Taxonomie", Feld "Taxonomie ID")
 * Artname (in ArtenDb: Datensammlung "Taxonomie", Feld "Artname vollständig")
 * Status (in ArtenDb: Datensammlung "Taxonomie", Feld "Status")
