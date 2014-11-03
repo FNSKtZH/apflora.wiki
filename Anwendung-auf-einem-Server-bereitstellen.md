@@ -1,15 +1,16 @@
 ### Virtueller Server
 
 1. Server mit Ubuntu 14.04 bereitstellen. Z.B. auf [digital ocean](//digitalocean.com)
-1. Zugriffe auf den Server sichern [Anleitung](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
-1. Firewall einrichten [Anleitung](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
-1. fail2ban einrichten [Anleitung](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-fail2ban-on-ubuntu-14-04)
+1. Zugriffe auf den Server sichern ([Anleitung](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04))
+1. Firewall einrichten ([Anleitung](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server))
+1. fail2ban einrichten ([Anleitung](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-fail2ban-on-ubuntu-14-04))
 
 ### Datenbank
 1. MySQL installieren: `sudo apt-get install mysql-server`
 1. als root anmelden: `mysql -u root -p`
 1. Benutzer alexande erstellen: `CREATE USER alexande IDENTIFIED BY 'password';`
 1. Tabellen schaffen und Rechte gewähren:
+
     ```
     CREATE DATABASE `alexande_apflora` CHARACTER SET utf8 COLLATE utf8_general_ci;
     GRANT ALL ON `alexande_apflora`.* TO `alexande`@localhost IDENTIFIED BY 'password';
@@ -19,6 +20,7 @@
     GRANT ALL ON `alexande_beob`.* TO `alexande`@localhost IDENTIFIED BY 'password';
     FLUSH PRIVILEGES;
     ```
+
 1. Datenbanken importieren:
     ```
     mysql -u root -p alexande_apflora < alexande_apflora.sql
