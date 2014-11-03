@@ -37,7 +37,7 @@
 
     `@'%'` ist wichtig, damit ein ODBC-Zugriff erfolgen kann!
 
-    in `sudo nano /etc/mysql/my.cnf` ist vermutlich eine 'bind-address' eingestellt, z.b. '127.0.0.1'. Sie muss auskommentiert werden - sonst scheitert der ODBC-Zugriff.
+    In `sudo nano /etc/mysql/my.cnf` ist vermutlich eine 'bind-address' eingestellt, z.b. '127.0.0.1'. Sie muss auskommentiert werden - sonst scheitert der ODBC-Zugriff.
 
 1. Datenbanken importieren:
 
