@@ -1,5 +1,5 @@
 ### Technische Voraussetzungen
-Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wird apflora.ch entwickelt. Firefox wird offenbar regelmässig produktiv benutzt. Safari auf Mac OsX scheint zu funktionieren. Überraschenderweise funktioniert apflora.ch auf dem Internet Explorer erst ab Version 11 (kaum getestet).
+Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wird apflora.ch entwickelt. Firefox wird offenbar regelmässig produktiv benutzt. Safari auf Mac OsX scheint zu funktionieren. apflora.ch funktioniert auf dem Internet Explorer erst ab Version 10 (kaum getestet).
 
 ### Was müsst ihr wissen, um arbeiten zu können?
 * Die Anwendung ist hier: [http://apflora.ch](http://apflora.ch)
@@ -19,4 +19,4 @@ Ihr braucht einen modernen Browser. Empfehlenswert ist Google Chrome, darauf wir
 * Abies alba ist Testart. Hier könnt ihr alles ausprobieren, was euch (noch) nicht geheuer ist. Damit man auch üben kann, Populationen zu verschieben, ist auch Abutilon theophrasti Testart
 
 
-Bitte [meldet mir](mailto: alex@barbalex.ch) alle Fehler, Ideen und Verbesserungsvorschläge.
+Bitte [meldet mir](mailto: alex@gabriel-software.ch) alle Fehler, Ideen und Verbesserungsvorschläge.
