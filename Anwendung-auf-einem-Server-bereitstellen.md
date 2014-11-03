@@ -20,18 +20,18 @@
 1. Benutzer alexande erstellen:
 
     ```
-    CREATE USER alexande IDENTIFIED BY 'password';
+    CREATE USER alexande IDENTIFIED BY '<password>';
     ```
 
 1. Tabellen schaffen und Rechte gewähren:
 
     ```
     CREATE DATABASE `alexande_apflora` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_apflora`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    GRANT ALL ON `alexande_apflora`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
     CREATE DATABASE `alexande_apflora_views` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_apflora_views`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    GRANT ALL ON `alexande_apflora_views`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
     CREATE DATABASE `alexande_beob` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_beob`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    GRANT ALL ON `alexande_beob`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
     FLUSH PRIVILEGES;
     ```
 
