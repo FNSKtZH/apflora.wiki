@@ -1,3 +1,5 @@
+Hier wird beschrieben, wie es auf Windows geht. Ich habe eine unveröffentlichte Beschreibung für Mac OsX. Wenn das jemand braucht: einfach fragen.
+
 ## 1. XAMPP installieren
 1. [XAMPP downloaden](http://www.apachefriends.org)
 1. Einen Ordner mit Schreibrechten wählen, z.b. `<benutzername>/programme/xampp`
