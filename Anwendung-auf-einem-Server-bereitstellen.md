@@ -6,9 +6,23 @@
 1. fail2ban einrichten ([Anleitung](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-fail2ban-on-ubuntu-14-04))
 
 ### Datenbank
-1. MySQL installieren: `sudo apt-get install mysql-server`
-1. als root anmelden: `mysql -u root -p`
-1. Benutzer alexande erstellen: `CREATE USER alexande IDENTIFIED BY 'password';`
+1. MySQL installieren:
+
+    ```
+    sudo apt-get install mysql-server
+    ```
+
+1. als root anmelden:
+    
+    ```
+    mysql -u root -p
+    ```
+1. Benutzer alexande erstellen:
+
+    ```
+    CREATE USER alexande IDENTIFIED BY 'password';
+    ```
+
 1. Tabellen schaffen und Rechte gewähren:
 
     ```
@@ -22,13 +36,16 @@
     ```
 
 1. Datenbanken importieren:
+
     ```
     mysql -u root -p alexande_apflora < alexande_apflora.sql
     mysql -u root -p alexande_beob < alexande_beob.sql
     mysql -u root -p alexande_apflora_views < ViewsGenerieren.sql
     ```
     [Link zu ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql). Die übrigen zwei Dateien aus aktueller Datenbank "dumpen"
+
 1. Testen:
+
     ```
     exit
     mysql -u alexande -p
