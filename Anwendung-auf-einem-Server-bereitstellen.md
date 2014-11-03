@@ -82,9 +82,9 @@
     gulp prod
     ```
 
-    Wichtig: in server.js muss id IP '0.0.0.0' lauten
+    Wichtig: in server.js muss die IP '0.0.0.0' lauten
 
-1. dist-Ordner auf den Server nach '/home/<username>/apflora' kopieren
+1. dist-Ordner auf den Server kopieren, nach `/home/<username>/apflora`
 1. Abhängigkeiten installieren:
 
     ```
