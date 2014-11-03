@@ -27,13 +27,17 @@
 
     ```
     CREATE DATABASE `alexande_apflora` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_apflora`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
+    GRANT ALL ON `alexande_apflora`.* TO `alexande`@`%` IDENTIFIED BY '<password>';
     CREATE DATABASE `alexande_apflora_views` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_apflora_views`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
+    GRANT ALL ON `alexande_apflora_views`.* TO `alexande`@`%` IDENTIFIED BY '<password>';
     CREATE DATABASE `alexande_beob` CHARACTER SET utf8 COLLATE utf8_general_ci;
-    GRANT ALL ON `alexande_beob`.* TO `alexande`@localhost IDENTIFIED BY '<password>';
+    GRANT ALL ON `alexande_beob`.* TO `alexande`@`%` IDENTIFIED BY '<password>';
     FLUSH PRIVILEGES;
     ```
+
+    `%` ist wichtig, damit ein ODBC-Zugriff erfolgen kann!
+
+    in '/etc/mysql/my.cnf' ist vermutlich eine bind-address eingestellt, z.b. 127.0.0.1. Sie muss auskommentiert werden - sonst scheitert der ODBC-Zugriff.
 
 1. Datenbanken importieren:
 
