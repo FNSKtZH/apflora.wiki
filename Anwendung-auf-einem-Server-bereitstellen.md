@@ -1,39 +1,99 @@
-### 1. Dateien uploaden
+### Virtueller Server
 
-Die Dateien aus dem geklonten Repo (siehe [Entwicklungsumgebung einrichten](https://github.com/barbalex/FNSKtZH/wiki/Entwicklungsumgebung-einrichten)) per [ftp](http://de.wikipedia.org/wiki/File_Transfer_Protocol) auf den Webserver kopieren.
+1. Server mit Ubuntu 14.04 bereitstellen. Z.B. auf [digital ocean](//digitalocean.com)
+1. Zugriffe auf den Server sichern [Anleitung](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-14-04)
+1. Firewall einrichten [Anleitung](https://www.digitalocean.com/community/tutorials/how-to-setup-a-firewall-with-ufw-on-an-ubuntu-and-debian-cloud-server)
+1. fail2ban einrichten [Anleitung](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-fail2ban-on-ubuntu-14-04)
 
-### 2. URL anpassen
- 
-Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql)).
+### Datenbank
+1. MySQL installieren: `sudo apt-get install mysql-server`
+1. als root anmelden: `mysql -u root -p`
+1. Benutzer alexande erstellen: `CREATE USER alexande IDENTIFIED BY 'password';`
+1. Tabellen schaffen und Rechte gewähren:
+    ```
+    CREATE DATABASE `alexande_apflora` CHARACTER SET utf8 COLLATE utf8_general_ci;
+    GRANT ALL ON `alexande_apflora`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    CREATE DATABASE `alexande_apflora_views` CHARACTER SET utf8 COLLATE utf8_general_ci;
+    GRANT ALL ON `alexande_apflora_views`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    CREATE DATABASE `alexande_beob` CHARACTER SET utf8 COLLATE utf8_general_ci;
+    GRANT ALL ON `alexande_beob`.* TO `alexande`@localhost IDENTIFIED BY 'password';
+    FLUSH PRIVILEGES;
+    ```
+1. Datenbanken importieren:
+    ```
+    mysql -u root -p alexande_apflora < alexande_apflora.sql
+    mysql -u root -p alexande_beob < alexande_beob.sql
+    mysql -u root -p alexande_apflora_views < ViewsGenerieren.sql
+    ```
+    [Link zu ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql). Die übrigen zwei Dateien aus aktueller Datenbank "dumpen"
+1. Testen:
+    ```
+    exit
+    mysql -u alexande -p
+    show databases;
+    use alexande_apflora;
+    show tables;
+    select * from tblAktionsplan limit 10;
+    ```
 
+### apflora
+1. node.js installieren:
+    [Anleitung](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-an-ubuntu-14-04-server)
+    ```
+    curl -sL https://deb.nodesource.com/setup | sudo bash -
+    sudo apt-get install nodejs
+    sudo apt-get install build-essential
+    ```
+1. Port 80 auf 4000 weiterleiten:
+    Soll bei jedem Neustart passieren: `sudo nano /etc/rc.local`
+    Anfügen: `sudo iptables -t nat -A PREROUTING -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 4000`
+1. Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql))
+1. apflora: Produktive Version bauen: lokal `gulp prod`. Wichtig: in server.js muss id IP '0.0.0.0' lauten
+1. dist-Ordner nach '/home/<username>/apflora' kopieren
+1. Abhängigkeiten installieren: '/home/<username>/apflora npm install'
+1. forever installieren: `sudo npm install forever -g`
+1. apflora 'forever' starten: `forever start /home/<username>/apflora/server.js`
 
-### 3. MySql konfigurieren
-
-1. Datenbank alexande_apflora erstellen. Dazu kann ein bestehendes sql-Dumpfile benutzt werden. [Hier](https://github.com/barbalex/FNSKtZH/raw/master/etc/alexande_apflora.sql.zip) eines mit der reinen Struktur (Achtung: kann veraltet sein)
-1. Die Datenbank mit den Views erstellen ([ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) ausführen)
-1. Beobachtungen bereitstellen (dumpfile von alexande_beob verwenden)
-
-### 4. Apache konfigurieren
-
-In httpd.conf Standard-User und -passwort wie nachfolgend ergänzen:
-
- ```
-# Standard-Login für apflora
-SetEnv MYSQL_USER "mein_username"
-SetEnv MYSQL_PASSWORD "xyz_mein_sicheres_passwort"
- ```
- 
-Dann apache neu starten:
-
+### Tägliche Datensicherung
+1. skript erstellen:
 ```
-sudo service apache2 restart
+nano
 ```
- 
-Die .php-Dateien holen sich User und Passwort von hier. So müssen User und Passwort nicht in den Dateien (öffentlich sichtbar) gespeichert werden. httpd.conf ist sicher.
 
-Pfad für httpd.conf in zpanel: `/etc/zpanel/configs/apache/httpd.conf`
-
-Also:
+Skript-Code einkopieren:
 ```
-nano /etc/zpanel/configs/apache/httpd.conf
+# dumped alexande_apflora
+# stellt dem Filenamen das Datum voran
+# komprimiert das File
+# kopiert das File auf die dropbox
+# entfernt das File
+FILENAME=$(date +"%Y-%m-%d_%H-%M-%S_apflora.sql")
+FILENAME_GZ=$FILENAME.tar.gz
+mysqldump --user root --password=<password> --databases alexande_apflora > $FILENAME
+tar cvzf $FILENAME_GZ $FILENAME
+/home/alex/dropbox_uploader.sh upload $FILENAME_GZ $FILENAME_GZ
+rm $FILENAME
+rm $FILENAME_GZ
+```
+
+Datei speichern als: 'sichereApfloraAufDropbox.sh'
+
+Datei ausführbar machen: `bash -c "/home/<username>/sichereApfloraAufDropbox.sh"`
+
+Bash-Datei erstellen, welches sichereApfloraAufDropbox.sh aufruft: 
+```
+nano
+```
+
+Skript-Code einfügen: `bash -c "/home/alex/sichereApfloraAufDropbox.sh"`
+
+Cron-Job einrichten: `crontab -e`
+
+Cron-Code einfügen:
+```
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games
+SHELL=/bin/bash
+HOME=/home/<username>
+#täglich um 0 Uhr alexande_apflora dumpen und auf dropbox verschieben (Server scheint 6 Stunden verschoben)
+0 18 * * * /home/<username>/sichereApf.bash
 ```
