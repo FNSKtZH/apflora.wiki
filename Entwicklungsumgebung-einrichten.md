@@ -59,7 +59,7 @@ cd apflora
 
 Benötigte plugins installieren:
 ```
-npm install gulp-autoprefixer gulp-minify-css gulp-concat gulp-uglify gulp-notify gulp-rename gulp-sftp --save-dev
+npm install
 ```
 
 Windows-Benutzer müssen auch [Growl](http://www.growlforwindows.com/gfw/default.aspx) installieren, damit gulp-notify's Meldungen funktionieren.
@@ -76,8 +76,14 @@ Task 'watch' starten: Bei jeder Änderung einer Datei werden .css- und .js-files
 gulp
 ```
 
-Vor dem Upload files minifien und die Projektdateien nach apflora.ch sftp-en:
+Files minifien und die Projektdateien in den dist-Ordner kopieren:
 ```
 gulp prod
 ```
-Setzt das Vorhandensein der .ftppass-Datei (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server enthält. Sie liegt aus Sicherheitsgründen nicht auf GitHub > [Alex](mailto:alex@gabriel-software.ch) fragen.
+
+Files aus dem dist-Ordner auf apflora.ch sftp-len:
+```
+gulp prod_sftp
+```
+
+Setzt das Vorhandensein von Passwort-Dateien (zuoberst im Projektordner) voraus, welche Benutzername und Passwort für den Server und die MySQL-Datenbank enthalten. Sie liegen aus Sicherheitsgründen nicht auf GitHub > [Alex](mailto:alex@gabriel-software.ch) fragen.
