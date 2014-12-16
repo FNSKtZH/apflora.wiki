@@ -7,7 +7,7 @@ Hier wird beschrieben, wie es auf Windows geht. Ich habe eine unveröffentlichte
 
 ## 2. Datenbank erstellen
 
-sql-Exporte der zwei Datenbanken mit echten Daten erstellen (alexande_apflora, alexande_beob) (beob komprimieren)
+sql-Exporte der zwei Datenbanken mit echten Daten erstellen (apflora, apfloraBeob) (beob komprimieren)
 
 ### Importe grosser Dateien ermöglichen:
 
@@ -36,9 +36,9 @@ mysql neu starten
 in php-MyAdmin:
 
 1. Neuen Benutzer alexande mit Passwort gemäss [dieser Anleitung](https://github.com/FNSKtZH/apflora/wiki/Anwendung-auf-einem-Server-bereitstellen#4-apache-konfigurieren) erstellen. Unter "Anmelde-informationen ändern" auf Host "localhost" mit dem Passwort Zugriff gewähren
-1. Drei Datenbanken erstellen (alexande_apflora, alexande_apflora_views, alexande_beob)
+1. Drei Datenbanken erstellen (apflora, apfloraViews, apfloraBeob)
 1. Daten importieren
-1. Views erstellen: [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) in alexande_apflora_views laufen lassen
+1. Views erstellen: [ViewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/ViewsGenerieren.sql) in apfloraViews laufen lassen
 
 ## 3. Anwendung lokal installieren
 1. [Diese github repo](https://github.com/FNSKtZH/apflora) lokal klonen (z.B. klicken auf: "Clone in Desktop")
