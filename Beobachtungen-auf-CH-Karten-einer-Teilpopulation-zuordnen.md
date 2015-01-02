@@ -7,6 +7,7 @@ Ihr könnt in den CH-Karten Beobachtungen Teilpopulationen zuordnen. Das geht so
   - und alle Beobachtungen, ausser den nicht zuzuordnenden (unbeschriftet)
   - sie enthält alle Zuordnungen, das heisst: Wurde eine Beobachtung einer Teilpopulation zugeordnet, führt eine violette Linie von der Beobachtung zur Teilpopulation
   - ihr erkennt die zu beurteilenden Beobachtungen also daran, dass sie noch mit keiner Teilpopulation verbunden sind
+  
   ![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/2.png)
 1. Beobachtungen auf Teilpopulationen ziehen:
   - dazu klickt ihr auf die Beobachtung. Es öffnet sich ein Popup (siehe unten). Und es erscheint ein blauer Punkt.![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/3.png)
