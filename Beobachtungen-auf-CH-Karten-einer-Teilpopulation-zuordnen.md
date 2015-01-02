@@ -25,6 +25,6 @@ Ihr könnt in den CH-Karten Beobachtungen Teilpopulationen zuordnen. Das geht so
   - Geheimtipp: Liegen Beobachtungen nahe beieinander, können sie einander verdecken. Ist der blaue Punkt verdeckt, könnt ihr ihn nicht ziehen :-(. Ihr könnt aber entweder das Formular der Beobachtung öffnen und dort zuordnen (siehe unten). Oder: Ihr zieht die verdeckende Beobachtung einfach weg, auf einen leeren Bereich der Karte. Solange ihr sie nicht auf eine Teilpopulation zieht, wird sie nicht verändert!
 - klickt ihr auf eine Beobachtung, öffnet sich ein "Popup". Es enthält eine Liste aller Beobachtungen und Teilpopulationen, die nahe am geklickten Ort liegen und einander somit verdecken können
 
-![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/5.png)
+  ![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/5.png)
   - klickt ihr in dieser Liste bei einer Beobachtung auf "Formular öffnen", öffnet sich das Formular für die Zuordnung von Beobachtungen auf der linken Seite des Bildschirms. So könnt ihr auch eine Beobachtung zuordnen, die von einer anderen verdeckt wird. Oder die Beobachtung einer bestimmten Teilpopulation zuordnen, wenn sich mehrere Teilpopulationen verdecken sollten
   - das geöffnete Popup schliesst sich, sobald ihr die Beobachtung zu einer Teilpopulation zu schieben beginnt (damit sie nichts verdecken kann)
