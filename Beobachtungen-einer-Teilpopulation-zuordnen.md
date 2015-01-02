@@ -24,7 +24,7 @@ oder im Strukturbaum:
 1. Artförderprogramm wählen
 2. Im Strukturbaum die gewünschte Beobachtung zu den Beobachtungen der gewünschten Teilpopulation ziehen (drag and drop). Nachtrag: Drag and drop wurde ausgeschaltet, weil im externen Modul ein Fehler steckte, der das Speichern verhindern konnte. Stattdessen kann man mit dem Menu ausschneiden und einfügen
 
-oder auf dem Luftbild:
+oder auf Google-Karten:
 
 1. Luftbild mit Teilpopulationen und nicht beurteilten Beobachtungen öffnen (im Strukturbaum mit der rechten Maustaste auf "nicht beurteilte Beobachtungen" klicken)
 2. Beobachtungen mit der Maus auf Teilpopulationen ziehen
