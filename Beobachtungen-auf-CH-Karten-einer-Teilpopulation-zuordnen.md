@@ -8,7 +8,7 @@
   
   ![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/2.png)
 1. Beobachtungen auf Teilpopulationen ziehen:
-  - dazu klickt ihr auf die Beobachtung. Es öffnet sich ein "Popup2. Und es erscheint ein blauer Punkt.
+  - dazu klickt ihr auf die Beobachtung. Es öffnet sich ein "Popup". Und es erscheint ein blauer Punkt.
   ![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/3.png)
   - diesen könnt ihr nun auf eine Teilpopulation ziehen. Damit ordnet ihr die Beobachtung dieser Teilpopulation zu
   - die Beobachtung kehrt an ihre ursprüngliche Lage zurück
