@@ -19,7 +19,9 @@ Ihr könnt in den CH-Karten Beobachtungen Teilpopulationen zuordnen. Das geht so
     - oder die Zuordnung nochmals ändern (andere Teilpopulation wählen, "nicht beurteilt", "nicht zuordnen") > die zuordnende Linie auf der Karte wird entsprechend aktualisiert
     - damit ihr in dieser etwas kleineren Ansicht effizient arbeiten könnt, wurde sie angepasst:
       - die Felder "Nicht zuordnen" und "Bemerkungen zur Zuordnung" wurden nach oben verschoben
-      - die Höhe der Optionenliste "Einer Teilpopulation zuordnen" ist begrenzt. Es werden noch ca. die 12 nächst gelegenen Teilpopulationen angezeigt. Für die übrigen könnt ihr runterscrollen![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/4.png)
+      - die Höhe der Optionenliste "Einer Teilpopulation zuordnen" ist begrenzt. Es werden noch ca. die 12 nächst gelegenen Teilpopulationen angezeigt. Für die übrigen könnt ihr runterscrollen
+
+  ![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/4.png)
   - Geheimtipp: Liegen Beobachtungen nahe beieinander, können sie einander verdecken. Ist der blaue Punkt verdeckt, könnt ihr ihn nicht ziehen :-(. Ihr könnt aber entweder das Formular der Beobachtung öffnen und dort zuordnen (siehe unten). Oder: Ihr zieht die verdeckende Beobachtung einfach weg, auf einen leeren Bereich der Karte. Solange ihr sie nicht auf eine Teilpopulation zieht, wird sie nicht verändert!
 - klickt ihr auf eine Beobachtung, öffnet sich ein "Popup". Es enthält eine Liste aller Beobachtungen und Teilpopulationen, die nahe am geklickten Ort liegen und einander somit verdecken können![](https://github.com/FNSKtZH/apflora/blob/master/wiki_images/5.png)
   - klickt ihr in dieser Liste bei einer Beobachtung auf "Formular öffnen", öffnet sich das Formular für die Zuordnung von Beobachtungen auf der linken Seite des Bildschirms. So könnt ihr auch eine Beobachtung zuordnen, die von einer anderen verdeckt wird. Oder die Beobachtung einer bestimmten Teilpopulation zuordnen, wenn sich mehrere Teilpopulationen verdecken sollten
