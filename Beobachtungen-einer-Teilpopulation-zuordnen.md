@@ -39,7 +39,7 @@ Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infofl
 
 **3.1 Original-Beobachtungen nach Herkunft separat gespeichert**
 
-Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") werden getrennt gespeichert.
+Beobachtungen von Info Spezies ("beob_infospezies") und EvAB ("beob_evab") werden getrennt gespeichert.
 EvAB-Beobachtungen in der Struktur, in der sie von EvabGeoDB_Master.mdb an die nationalen Zentren exportiert werden (Abfrage "vExportZDSF"). Die Daten von Info Spezies in der Struktur, die von der FNS (Andreas Baumann) aufbereitet wurde. 
 
 Zweck: 
@@ -49,7 +49,7 @@ Zweck:
 
 **3.2 Beobachtungen werden "bereitgestellt"**
 
-Dabei werden grundlegende Felder aus Info Spezies und EvAB in der Tabelle "tblBeobBereitgestellt" vereinigt. Benötigte Felder:
+Dabei werden grundlegende Felder aus Info Spezies und EvAB in der Tabelle "beob_bereitgestellt" vereinigt. Benötigte Felder:
 * NO_NOTE (indiziert)
 * NO_NOTE_PROJET (= ID aus EvAB) (indiziert)
 * NO_ISFS (indiziert)
@@ -62,14 +62,14 @@ Zweck:
 * Die Felder Autor und Datum sind schon aus mehreren Originalfeldern zusammengesetzt, d.h. sie müssen nicht bei jeder Abfrage zusammengesetzt werden
 * Einfaches Arbeiten, da die Beobachtungen von EvAB und von Info Spezies in einer Liste enthalten sind
 
-Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird dann direkt auf die Originaldaten in "tblBeobInfoSpezies" und "tblBeobEvab" zugegriffen.
+Um die Darstellung im Formular aufzubauen (wo alle Infos angezeigt werden sollen), wird dann direkt auf die Originaldaten in "beob_infospezies" und "beob_evab" zugegriffen.
 
-**3.3 Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** und zwar in der Tabelle "tblBeobZuordnung".
+**3.3 Infos der ApFloraDb zu Beobachtungen werden in einer eigenen Tabelle gespeichert** und zwar in der Tabelle "beobzuordnung".
 
 Zweck: 
-* Werden die Originaltabellen "tblBeobInfoSpezies" und "tblBeobEvab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "tblBeobZuordnung" steckt
+* Werden die Originaltabellen "beob_infospezies" und "beob_evab" aktualisiert, können sie einfach ersetzt werden, da die Arbeit der ApFlora in der Tabelle "beobzuordnung" steckt
 
-Struktur von tblBeobZuordnung:
+Struktur von "beobzuordnung":
 * NO_NOTE (indiziert, ID aus Info Spezies oder ID aus EvAB)
 * TPopId: dieser Teilpopulation wurde die Beobachtung zugeordnet (indiziert)
 * BeobNichtZuordnen: Ja oder nein. Wird ja gesetzt, wenn eine Beobachtung keiner Teilpopulation zugeordnet werden kann. Sollte im Bemerkungsfeld begründet werden. In der Regel ist die Artbestimmung zweifelhaft. Oder die Beobachtung ist nicht (genau genug) lokalisierbar
@@ -78,7 +78,7 @@ Struktur von tblBeobZuordnung:
 
 **3.4 Nicht bearbeitete Originaldaten liegen in separater Datenbank**
 
-Beobachtungen von Info Spezies ("tblBeobInfoSpezies") und EvAB ("tblBeobEvab") sowie die bereitgestellten Daten ("tblBeobBereitgestellt") liegen in der Datenbank "alexande_beob". Alle Daten von AP Flora selbst liegen in der Datenbank "alexande_apflora".
+Beobachtungen von Info Spezies ("beob_infospezies") und EvAB ("beob_evab") sowie die bereitgestellten Daten ("beob_bereitgestellt") liegen in der Datenbank "apflora_beob". Alle Daten von AP Flora selbst liegen in der Datenbank "apflora".
 
 Zweck: 
 * Klare Trennung der Daten nach Zuständigkeit
@@ -94,15 +94,15 @@ Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/
 
 geht so:
 
-1. aus der neuen "tblBeobInfoSpezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen:<br>
-    ```DELETE FROM tblBeobInfoSpezies WHERE ZH_GUID is not null```
+1. aus der neuen "beob_infospezies" noch in Access alle von der FNS stammenden (und daher im EvAB-Master enthaltenen) Beobachtungen löschen:<br>
+    ```DELETE FROM beob_infospezies WHERE ZH_GUID is not null```
     
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 
-1. "tblBeobEvab" vorbereiten: Mithilfe der in EvAB enthaltenen View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: ```NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)```
+1. "beob_evab" vorbereiten: Mithilfe der in EvAB enthaltenen View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: ```NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)```
 
 1. Es empfiehlt sich auch, die Beobachtungen aus dem Projekt der AP Flora NICHT zu importieren (bisher sind die offenbar noch nicht enthalten?)
 
-1. Dann werden auf dem Webserver in MySql die neuen in die zuvor geleerte Tabellen "tblBeobInfoSpezies" und "tblBeobEvab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) benutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
+1. Dann werden auf dem Webserver in MySql die neuen in die zuvor geleerte Tabellen "beob_infospezies" und "beob_evab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) benutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
 
-1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "tblBeobBereitgestellt" bereitgestellt (sql [hier](https://github.com/barbalex/apflora/blob/master/sql/Beobachtungen_aktualisieren.sql))
+1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "beob_bereitgestellt" bereitgestellt (sql [hier](https://github.com/barbalex/apflora/blob/master/sql/Beobachtungen_aktualisieren.sql))
