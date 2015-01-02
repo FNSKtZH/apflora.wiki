@@ -1,4 +1,4 @@
-Ihr könnt nun in den CH-Karten Beobachtungen Teilpopulationen zuordnen. Das geht so:
+Ihr könnt in den CH-Karten Beobachtungen Teilpopulationen zuordnen. Das geht so:
 
 1. im Strukturbaum mit der rechten Maustaste das Menü für eine Teilpopulation öffnen
 1. "auf CH-Karten Beobachtungen zuordnen" klicken
