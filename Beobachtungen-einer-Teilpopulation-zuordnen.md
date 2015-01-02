@@ -19,12 +19,10 @@ Im Formular:
 2. Im Strukturbaum eine nicht beurteilte Beobachtung wählen
 3. Im Formular bei "Einer Teilpopulation zuordnen" die gewünschte wählen
 
-oder in CH-Karten:
+oder in CH-Karten [siehe Anleitung](https://github.com/FNSKtZH/apflora/wiki/Beobachtungen-auf-CH-Karten-einer-Teilpopulation-zuordnen):
 
 1. Im Strukturbaum rechte Maustaste auf die gewünschte Teilpopulation > "auf CH-Karten Beobachtungen zuordnen"
 2. Beobachtung auf die Teilpopulation ziehen
-
-[siehe Anleitung](https://github.com/FNSKtZH/apflora/wiki/Beobachtungen-auf-CH-Karten-einer-Teilpopulation-zuordnen)
 
 oder im Strukturbaum:
 
