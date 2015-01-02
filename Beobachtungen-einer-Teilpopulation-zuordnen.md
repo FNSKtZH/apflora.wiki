@@ -20,6 +20,7 @@ Im Formular:
 3. Im Formular bei "Einer Teilpopulation zuordnen" die gewünschte wählen
 
 oder in CH-Karten:
+
 1. Im Strukturbaum rechte Maustaste auf die gewünschte Teilpopulation > "auf CH-Karten Beobachtungen zuordnen"
 2. Beobachtung auf die Teilpopulation ziehen
 
