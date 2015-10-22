@@ -1,12 +1,14 @@
 Wer von Microsoft Access oder einem GIS aus auf die MySQL-Daten greifen will, braucht eine ODBC-Verbindung.
 
-Voraussetzungen:
+### Voraussetzungen:
 
 - [MySQL-ODBC-Treiber](http://dev.mysql.com/downloads/connector/odbc/)
 - Für Access wird die 32bit-Version benötigt
 - Die adminDB muss mit **genau derselben** Treiberversion konfiguriert worden sein 
 
-Neue System-DSN einrichten. Auf Windows 8 geht das so:
+### System-DSN einrichten.
+
+Auf Windows 8 geht das so:
 
 1. "Systemsteuerung" öffnen
 1. "Verwaltung" öffnen
@@ -26,6 +28,10 @@ Neue System-DSN einrichten. Auf Windows 8 geht das so:
 
 Das Vorgehen kann in anderen Windows-Versionen etwas abweichen.
 
-[Hier](https://raw.github.com/FNSKtZH/apflora/master/Access/apflora.dsn) ist eine Datei-DSN-Vorlage.
-Man kann sie benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden (obige Schritte 6 bis 11): Meist gibt es die Möglichkeit, eine Datei zu wählen, um die DSN zu bestimmen.
+### Vorlage-Datei benutzen
+
+[Hier](https://raw.github.com/FNSKtZH/apflora/master/Access/apflora.dsn) findet ihr eine Vorlage für eine Datei-DSN.
+
+Man kann sie benutzen, um in Access (und vermutlich auch vom GIS aus) eine Tabelle von MySQL einzubinden (obige Schritte 6 bis 11).
+
 Ersetzt den Platzhalter bei PASSWORD= mit dem richtigen Passwort. Dann muss man nur noch die Datenbank wählen, den Rest steht in der Datei.
