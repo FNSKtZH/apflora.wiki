@@ -80,15 +80,14 @@
     ```
 
 1. Falls der Webserver eine andere URL benutzt, muss sie in ein paar Stellen im Code ersetzt werden (ausschliesslich in Views, also in [viewsGenerieren.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/viewsGenerieren.sql), [viewsGenerieren2.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/viewsGenerieren2.sql), [viewsGenerieren3.sql](https://github.com/FNSKtZH/apflora/blob/master/sql/viewsGenerieren3.sql))
-1. apflora: Produktive Version bauen: lokal
+1. Im lokalen Projektordner die Produktive Version bauen und in den Ordner 'apflora' des Servers schicken: 
 
     ```
-    gulp prod
+    gulp run yolo
     ```
 
     Wichtig: in server.js muss die IP '0.0.0.0' lauten
 
-1. dist-Ordner auf den Server kopieren, nach `/home/<username>/apflora`
 1. Abhängigkeiten installieren:
 
     ```
