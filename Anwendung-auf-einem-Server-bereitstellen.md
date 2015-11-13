@@ -95,18 +95,20 @@
     /home/<username>/apflora npm install
     ```
 
-1. forever installieren:
+1. pm2 installieren:
 
     ```
-    sudo npm install forever -g
+    sudo npm install pm2 -g
     ```
 
-1. apflora 'forever' starten:
+1. apflora mit pm2 starten:
 
     ```
-    forever start /home/<username>/apflora/server.js
+    export NODE_ENV=production
+    NODE_ENV=production pm2 start server.js
+    pm2 startup ubuntu
     ```
-
+> den von pm2 generierten Befehl ausführen
 
 ### Tägliche Datensicherung
 1. skript erstellen:
