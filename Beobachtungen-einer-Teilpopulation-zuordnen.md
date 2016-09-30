@@ -55,8 +55,10 @@ Zweck:
 **3.2 Beobachtungen werden "bereitgestellt"**
 
 Dabei werden grundlegende Felder aus Info Spezies und EvAB in der Tabelle "beob_bereitgestellt" vereinigt. Benötigte Felder:
-* NO_NOTE (indiziert)
-* NO_NOTE_PROJET (= ID aus EvAB) (indiziert)
+* NO_NOTE (indiziert) (nur in der alten Version von apflora benutzt)
+* NO_NOTE_PROJET (= ID aus EvAB) (indiziert) (nur in der alten Version von apflora benutzt)
+* BeobId (= ID aus EvAB oder Info Spezies, in Text umgewandelt, indiziert)
+* QuelleId (1 für EvAB, 2 für Info Spezies)
 * NO_ISFS (indiziert)
 * Datum (indiziert)
 * Autor
