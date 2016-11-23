@@ -13,7 +13,7 @@ Wenn sie nicht ändern, ersetzt man die bestehende Datei so:
   * Spaltenname: 'myTyp'
   * Inhalt: 'Detailplan'
 2. Layer im geojson-Format exportieren als 'detailplaene.geojson'
-3. diese Datei per ftp nach http://apflora.ch/geojson beamen
+3. diese Datei per ftp nach http://api.apflora.ch/geojson beamen
 4. apflora.ch neu laden
 
 Für die Schritte 1 und 2 kann man z.B. [QGis](http://www.qgis.org/) verwenden.
