@@ -3,7 +3,7 @@ Momentan enthalten die Detailpläne folgende Felder:
 * OBJEKTID
 * Fläche (aus: SHAPE_Area)
 * Bemerkunge
-* Bemerkung_1
+* Bemerkun_1
 
 Falls diese Felder ändern, muss die Programmierung geringfügig angepasst werden (window.apf.olmap.zeigeFeatureInfo).
 
