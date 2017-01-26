@@ -37,7 +37,7 @@ oder auf Google-Karten:
 <a name="vfb"></a>
 ### 2. Verfügbare Beobachtungen
 
-Im September 2013 wurden alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
+Im März 2016 wurden zuletzt alle Beobachtungen der [Info Spezies](http://www.infoflora.ch/de/allgemeines/info-species.html) und der Fachstelle Naturschutz für den Kanton Zürich integriert.
 
 <a name="datenstruktur"></a>
 ### 3. Datenstruktur
