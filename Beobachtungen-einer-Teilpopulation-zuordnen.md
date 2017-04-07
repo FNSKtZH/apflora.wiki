@@ -96,6 +96,8 @@ Zweck:
 
 Beobachtungen aus [EvAB-GeoDB's](http://www.aln.zh.ch/internet/baudirektion/aln/de/naturschutz/naturschutzdaten/tools/evab.html#a-content) können mit [dieser Access-Anwendung](https://github.com/FNSKtZH/apflora/raw/master/Access/beob_aus_evab.accdb) in der ApFloraDb bereitgestellt werden.
 
+Mithilfe der in EvAB enthaltenen View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei werden im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernt, z.B. in der Tabellenerstellungsabfrage mit: ```NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)```
+
 <a name="neuere-beobachtungen-der-info-flora-bereitstellen"></a>
 ### 5. Neuere Beobachtungen der Info Flora bereitstellen
 
@@ -106,10 +108,8 @@ geht so:
     
 1. Neue und alte Beobachtungen vergleichen: Gibt es alte, die in den neuen nicht mehr vorkommen? Wenn ja: Wieso? Es kann z.B. sein, dass Beobachtungen im Umfeld des Kt. Zürich bei einer Lieferung nicht mit geliefert wurden! Müssen diese alten behalten werden? Wurden solche Beobachtungen schon Teilpopulationen zugewiesen oder verworfen? Falls ja: Diese Beobachtungen in separate Tabelle auslagern und nach dem Import wieder anfügen
 
-1. "beob_evab" vorbereiten: Mithilfe der in EvAB enthaltenen View "vExportZDSF" wird die Tabelle erstellt, die importiert wird. Wichtig: Dabei im GUID (NO_NOTE_PROJET) die von Access gesetzten geschweiften Klammern entfernen, z.B. in der Tabellenerstellungsabfrage mit: ```NO_NOTE_PROJET: Teil([NO_NOTE_PROJET];2;36)```
-
 1. Es empfiehlt sich auch, die Beobachtungen aus dem Projekt der AP Flora NICHT zu importieren (bisher sind die offenbar noch nicht enthalten?)
 
-1. Dann werden auf dem Webserver in MySql die neuen in die zuvor geleerte Tabellen "beob_infospezies" und "beob_evab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) benutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
+1. Dann werden auf dem Webserver in PostgreSQL die neuen in die zuvor geleerte Tabellen "beob_infospezies" und "beob_evab" geladen. Am einfachsten wird das Programm [MS Access To MySQL](http://www.bullzip.com/products/a2m/info.php) benutzt. Bei den Feldern "NO_NOTE" bzw. "NO_NOTE_PROJET" Indizes erstellen. Sollte sich eines der oben aufgelisteten Felder (plus die Koordinatenfelder) verändert haben, muss die Anwendung im Code angepasst werden. Haben sich andere Felder verändert bzw. sind welche dazugekommen oder nicht mehr vorhanden, so macht das nichts (dazu wird das Formular dynamisch aus den vorhandenen Feldern aufgebaut)
 
 1. Danach werden für alle Arten, denen Beobachtungen zugeordnet wurden, die entsprechenden Daten in "beob_bereitgestellt" bereitgestellt (sql [hier](https://github.com/barbalex/apflora/blob/master/sql/Beobachtungen_aktualisieren.sql))
